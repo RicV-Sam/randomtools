@@ -1,0 +1,70 @@
+---
+layout: "layouts/course-reader.njk"
+title: "Advanced prompting | Spinnit"
+description: "Use four techniques that reliably improve difficult answers."
+canonical: "https://spinnit.site/learn/advanced-ai/advanced-prompting/"
+permalink: "/learn/advanced-ai/advanced-prompting/index.html"
+dateModified: "2026-12-03"
+lang: "en"
+noAlternates: true
+publicationStatus: "published"
+contentType: "lesson"
+h1: "Advanced prompting"
+jsonLd: "{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"name\":\"Advanced prompting\",\"description\":\"Use four techniques that reliably improve difficult answers.\",\"url\":\"https://spinnit.site/learn/advanced-ai/advanced-prompting/\",\"inLanguage\":\"en\",\"isAccessibleForFree\":true,\"provider\":{\"@type\":\"Organization\",\"name\":\"Spinnit\",\"url\":\"https://spinnit.site/\"},\"dateModified\":\"2026-12-03\"}"
+courseId: "advanced-ai"
+levelId: "level-1"
+levelNumber: 1
+levelTitle: "Course lessons"
+lessonId: "advanced-prompting"
+lessonNumber: 3
+estimatedMinutes: 12
+learningObjectives: ["Use four techniques that reliably improve difficult answers."]
+---
+<p>The five-part prompt from the Foundation handles most tasks. These four techniques handle the rest.</p>
+<p><strong>1. Show examples.</strong> Telling the AI what you want is good. Showing it is better. Give two or three examples of the input and the output you want, then the new input. This is the most reliable way to get a specific format or voice.</p>
+<p><strong>2. Ask it to plan first.</strong> For a complex task, ask the AI to set out its approach before producing the answer, or to work through the problem step by step. Many tools also have a thinking or reasoning mode for hard problems, which may be limited on free plans. Reasoning takes longer and is not needed for simple requests.</p>
+<p><strong>3. Separate your material from your instructions.</strong> When you paste a long text, mark clearly where it begins and ends, with a heading, a line or tags such as &quot;DOCUMENT START&quot; and &quot;DOCUMENT END&quot;. Put your instruction after the material. This stops the AI confusing your request with the content.</p>
+<p><strong>4. Ask for a critique, then a revision.</strong> After a first answer, ask: &quot;Act as a strict expert reviewer. List the weaknesses of that answer.&quot; Then: &quot;Now rewrite it fixing those.&quot; Two passes beat one.</p>
+<p><strong>Also useful:</strong></p>
+<ul>
+<li><strong>Ask for a structure.</strong> A table, numbered steps, or fixed headings make answers easier to check and reuse.</li>
+<li><strong>Give permission to be unsure.</strong> Add: &quot;If you do not know, say so instead of guessing.&quot; This reduces made-up answers. It does not remove them.</li>
+</ul>
+<p>No technique makes an answer trustworthy on its own. They raise quality. Checking is still your job.</p>
+<h2>Example</h2>
+<pre><code>I want product names rewritten in my shop's style. Here are 3 examples.
+
+Input: Blue cotton shirt, men's, long sleeve
+Output: The Everyday Shirt in Ocean Blue
+
+Input: Leather wallet, brown, 6 card slots
+Output: The Pocket Wallet in Chestnut
+
+Input: Canvas tote bag, natural, large
+Output: The Market Tote in Natural
+
+Now do these 5 in the same style. If a detail is missing, say so instead of inventing it.
+[paste 5 items]
+</code></pre>
+<h2>Your task</h2>
+<p>Take a task where AI answers have disappointed you. Try it three ways: with two or three examples, with a plan-first instruction, and with a critique-then-revise second pass. Note which technique helped most and save that prompt.</p>
+<section class="reader-quiz"><h2>Quick check</h2>
+<fieldset><legend>1. What is the most reliable way to get a specific format or voice?</legend>
+<label><input type="radio" name="q1" value="0"> Show two or three examples of what you want</label>
+<label><input type="radio" name="q1" value="1"> Describe it at length</label>
+<label><input type="radio" name="q1" value="2"> Ask politely</label>
+</fieldset>
+<details><summary>Check answer 1</summary><p>Show two or three examples of what you want</p></details>
+<fieldset><legend>2. Why mark where pasted material begins and ends?</legend>
+<label><input type="radio" name="q2" value="0"> To make the prompt longer</label>
+<label><input type="radio" name="q2" value="1"> It is required by the tool</label>
+<label><input type="radio" name="q2" value="2"> So the AI does not confuse your instructions with the content</label>
+</fieldset>
+<details><summary>Check answer 2</summary><p>So the AI does not confuse your instructions with the content</p></details>
+<fieldset><legend>3. What does &quot;If you do not know, say so&quot; achieve?</legend>
+<label><input type="radio" name="q3" value="0"> It guarantees correct answers</label>
+<label><input type="radio" name="q3" value="1"> It makes the AI refuse everything</label>
+<label><input type="radio" name="q3" value="2"> It reduces made-up answers, but you still need to check</label>
+</fieldset>
+<details><summary>Check answer 3</summary><p>It reduces made-up answers, but you still need to check</p></details>
+</section>

@@ -1,0 +1,65 @@
+---
+layout: "layouts/course-reader.njk"
+title: "Automation without code | Spinnit"
+description: "Set up a task that runs on its own, on a schedule or when something happens."
+canonical: "https://spinnit.site/learn/advanced-ai/automation-without-code/"
+permalink: "/learn/advanced-ai/automation-without-code/index.html"
+dateModified: "2026-12-03"
+lang: "en"
+noAlternates: true
+publicationStatus: "published"
+contentType: "lesson"
+h1: "Automation without code"
+jsonLd: "{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"name\":\"Automation without code\",\"description\":\"Set up a task that runs on its own, on a schedule or when something happens.\",\"url\":\"https://spinnit.site/learn/advanced-ai/automation-without-code/\",\"inLanguage\":\"en\",\"isAccessibleForFree\":true,\"provider\":{\"@type\":\"Organization\",\"name\":\"Spinnit\",\"url\":\"https://spinnit.site/\"},\"dateModified\":\"2026-12-03\"}"
+courseId: "advanced-ai"
+levelId: "level-1"
+levelNumber: 1
+levelTitle: "Course lessons"
+lessonId: "automation-without-code"
+lessonNumber: 8
+estimatedMinutes: 12
+learningObjectives: ["Set up a task that runs on its own, on a schedule or when something happens."]
+---
+<p>Automation means a task happens without you starting it. Combined with AI, it handles jobs that need a little judgement: sorting, summarising, drafting.</p>
+<p><strong>Three levels, from simplest:</strong></p>
+<ol>
+<li><strong>Scheduled tasks inside your AI tool.</strong> Some tools can run a prompt on a schedule, such as &quot;Every Monday at 8, summarise the news in my industry.&quot; Check whether your tool and plan offer it.</li>
+<li><strong>Automation apps.</strong> No-code services connect your apps with a simple rule: when this happens, do that. Many have free tiers with a limited number of runs a month, and many now include an AI step. Example: when a form is submitted, have AI draft a reply and save it as a draft email.</li>
+<li><strong>Features already in your apps.</strong> Email filters, calendar rules and spreadsheet functions automate a great deal with no AI at all. Use these first where they fit.</li>
+</ol>
+<p><strong>Choosing what to automate.</strong> A good candidate is frequent, follows the same steps each time, and does little harm if it goes wrong. Start with the chain you wrote down in Lesson 6.</p>
+<p><strong>Design it on paper first.</strong> Write: the trigger, each step, the output, and what should happen when something is missing or odd.</p>
+<p><strong>Keep a person in the loop.</strong> Have the automation create drafts, not send messages. Have it add rows to a review sheet, not change the master record. Remove the human check only after weeks of clean results, and never for money, legal matters or anything that cannot be undone.</p>
+<p><strong>Test with real examples,</strong> including messy ones. Check the first twenty runs yourself.</p>
+<p><strong>Mind the data.</strong> An automation passes information between services. Know which services see what, and keep confidential and personal data out unless you are sure it is permitted.</p>
+<p><strong>Look in on it.</strong> Automations fail quietly when an app changes. Put a monthly check in your calendar.</p>
+<h2>Example</h2>
+<pre><code>I want to automate this task without code: [describe what happens now, step by step, and how often]. I use these apps: [list]. Ask me up to 5 questions. Then design the simplest automation: the trigger, each step, where AI is needed and where a plain rule will do, what a person must review, and what could go wrong. Suggest which kind of free tool could run it and what its limits might be.
+</code></pre>
+<h2>Your task</h2>
+<p>List three tasks you repeat every week. Choose the one that is most frequent and least risky. Design it on paper with the prompt above. Build it if you have a suitable free tool, with a human review step, and check its first runs.</p>
+<h2>Try it on paper — Try an automation on a tiny batch</h2>
+<p>Design a reminder draft for each booking marked confirmed. Fictional rows: B17 confirmed, B18 cancelled, B17 confirmed again, B19 missing status. A second run receives the same rows. No messages are sent in this exercise.</p>
+<p>On paper, list the draft IDs from run one and run two. Decide what to do with the row that has no status. Explain what record the second run needs.</p>
+<details><summary>Compare your answer</summary><p>Run one creates one draft for B17 and records its booking ID and reminder type. B18 is skipped. B19 goes to review. Run two creates zero new drafts because the existing draft is recorded. Check the draft against the booking before any real send.</p></details>
+<section class="reader-quiz"><h2>Quick check</h2>
+<fieldset><legend>1. What makes a task a good first automation?</legend>
+<label><input type="radio" name="q1" value="0"> It is rare and high-risk</label>
+<label><input type="radio" name="q1" value="1"> It is frequent, follows the same steps, and does little harm if wrong</label>
+<label><input type="radio" name="q1" value="2"> It involves payments</label>
+</fieldset>
+<details><summary>Check answer 1</summary><p>It is frequent, follows the same steps, and does little harm if wrong</p></details>
+<fieldset><legend>2. What does keeping a person in the loop mean?</legend>
+<label><input type="radio" name="q2" value="0"> A person does every step by hand</label>
+<label><input type="radio" name="q2" value="1"> The automation prepares drafts or suggestions that a person approves</label>
+<label><input type="radio" name="q2" value="2"> Nobody checks anything</label>
+</fieldset>
+<details><summary>Check answer 2</summary><p>The automation prepares drafts or suggestions that a person approves</p></details>
+<fieldset><legend>3. A run stops just after saving the draft. What should a retry check first?</legend>
+<label><input type="radio" name="q3" value="0"> The number of rows in the new file</label>
+<label><input type="radio" name="q3" value="1"> Whether a draft already exists for this booking and reminder type</label>
+<label><input type="radio" name="q3" value="2"> The time the previous run started</label>
+</fieldset>
+<details><summary>Check answer 3</summary><p>Whether a draft already exists for this booking and reminder type</p><p>Checking the saved result helps prevent a duplicate after an interrupted run.</p>
+</details>
+</section>

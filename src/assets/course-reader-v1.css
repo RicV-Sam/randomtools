@@ -1,0 +1,16 @@
+.course-reader { overflow-wrap: anywhere; }
+.course-reader .learn-lesson__article { max-width: 52rem; margin-inline: auto; }
+.course-reader .learn-lesson__content { display: block; line-height: 1.7; }
+.course-reader :is(h2, fieldset) { margin-block-start: 2rem; }
+.course-reader pre { white-space: pre-wrap; padding: 1rem; border-inline-start: .25rem solid currentColor; font-size: 1em; }
+.course-reader fieldset { min-width: 0; border: 0; padding: 0; }
+.course-reader legend { font-weight: 700; }
+.course-reader .reader-quiz label { display: flex; gap: .75rem; align-items: center; min-height: 44px; cursor: pointer; }
+.course-reader summary { min-height: 44px; align-content: center; cursor: pointer; text-decoration: underline; }
+.course-reader details { margin-block: .75rem 1.5rem; }
+@media print {
+  .workbook { color: black; background: white; padding: 0; }
+  .workbook h2, .workbook h3 { break-after: avoid; }
+  .workbook #answers { break-before: page; }
+  body:has(.workbook) :is(nav, footer), .workbook header a { display: none; }
+}

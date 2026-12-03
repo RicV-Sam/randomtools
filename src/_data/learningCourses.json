@@ -62,5 +62,678 @@
         ]
       }
     ]
+  },
+  "foundation": {
+    "id": "foundation",
+    "title": "AI Foundation",
+    "shortTitle": "AI Foundation",
+    "description": "Get a useful first reply, ask for a change and check one important detail against its source.",
+    "url": "/learn/foundation/",
+    "availableLessonIds": [
+      "what-ai-chatbots-actually-are",
+      "what-ai-gets-wrong-and-why",
+      "choosing-your-first-free-ai-and-signing-up-safely",
+      "your-first-conversation",
+      "the-five-part-prompt",
+      "follow-ups",
+      "checking-answers-before-you-trust-them",
+      "safe-private-honest-and-free-for-longer"
+    ],
+    "levels": [
+      {
+        "id": "level-1",
+        "title": "Course lessons",
+        "number": 1,
+        "outcome": "Get a useful first reply, ask for a change and check one important detail against its source.",
+        "lessons": [
+          {
+            "id": "what-ai-chatbots-actually-are",
+            "title": "What AI chatbots actually are",
+            "number": 1,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/foundation/what-ai-chatbots-actually-are/"
+          },
+          {
+            "id": "what-ai-gets-wrong-and-why",
+            "title": "What AI gets wrong, and why",
+            "number": 2,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/foundation/what-ai-gets-wrong-and-why/"
+          },
+          {
+            "id": "choosing-your-first-free-ai-and-signing-up-safely",
+            "title": "Choosing your first free AI and signing up safely",
+            "number": 3,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/foundation/choosing-your-first-free-ai-and-signing-up-safely/"
+          },
+          {
+            "id": "your-first-conversation",
+            "title": "Your first conversation",
+            "number": 4,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/foundation/your-first-conversation/"
+          },
+          {
+            "id": "the-five-part-prompt",
+            "title": "The five-part prompt",
+            "number": 5,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/foundation/the-five-part-prompt/"
+          },
+          {
+            "id": "follow-ups",
+            "title": "Follow-ups",
+            "number": 6,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/foundation/follow-ups/"
+          },
+          {
+            "id": "checking-answers-before-you-trust-them",
+            "title": "Checking answers before you trust them",
+            "number": 7,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/foundation/checking-answers-before-you-trust-them/"
+          },
+          {
+            "id": "safe-private-honest-and-free-for-longer",
+            "title": "Safe, private, honest, and free for longer",
+            "number": 8,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/foundation/safe-private-honest-and-free-for-longer/"
+          }
+        ]
+      }
+    ]
+  },
+  "business-owners": {
+    "id": "business-owners",
+    "title": "AI for Business Owners",
+    "shortTitle": "AI for Business Owners",
+    "description": "Build a one-month marketing plan, check your costs and practise replying to customers.",
+    "url": "/learn/business-owners/",
+    "availableLessonIds": [
+      "teach-the-ai-your-business",
+      "know-your-customer-and-your-market",
+      "a-month-of-social-media-content-in-one-sitting",
+      "words-that-sell",
+      "customer-messages-complaints-and-reviews",
+      "images-logos-and-flyers-with-free-tools",
+      "quotes-invoices-policies-and-other-paperwork",
+      "numbers-pricing-costs-and-simple-spreadsheets",
+      "planning-and-decisions",
+      "capstone-your-one-month-plan-and-weekly-routine"
+    ],
+    "levels": [
+      {
+        "id": "level-1",
+        "title": "Course lessons",
+        "number": 1,
+        "outcome": "Build a one-month marketing plan, check your costs and practise replying to customers.",
+        "lessons": [
+          {
+            "id": "teach-the-ai-your-business",
+            "title": "Teach the AI your business",
+            "number": 1,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/teach-the-ai-your-business/"
+          },
+          {
+            "id": "know-your-customer-and-your-market",
+            "title": "Know your customer and your market",
+            "number": 2,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/know-your-customer-and-your-market/"
+          },
+          {
+            "id": "a-month-of-social-media-content-in-one-sitting",
+            "title": "A month of social media content in one sitting",
+            "number": 3,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/a-month-of-social-media-content-in-one-sitting/"
+          },
+          {
+            "id": "words-that-sell",
+            "title": "Words that sell",
+            "number": 4,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/words-that-sell/"
+          },
+          {
+            "id": "customer-messages-complaints-and-reviews",
+            "title": "Customer messages, complaints and reviews",
+            "number": 5,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/customer-messages-complaints-and-reviews/"
+          },
+          {
+            "id": "images-logos-and-flyers-with-free-tools",
+            "title": "Images, logos and flyers with free tools",
+            "number": 6,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/images-logos-and-flyers-with-free-tools/"
+          },
+          {
+            "id": "quotes-invoices-policies-and-other-paperwork",
+            "title": "Quotes, invoices, policies and other paperwork",
+            "number": 7,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/quotes-invoices-policies-and-other-paperwork/"
+          },
+          {
+            "id": "numbers-pricing-costs-and-simple-spreadsheets",
+            "title": "Numbers: pricing, costs and simple spreadsheets",
+            "number": 8,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/numbers-pricing-costs-and-simple-spreadsheets/"
+          },
+          {
+            "id": "planning-and-decisions",
+            "title": "Planning and decisions",
+            "number": 9,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/planning-and-decisions/"
+          },
+          {
+            "id": "capstone-your-one-month-plan-and-weekly-routine",
+            "title": "Capstone: your one-month plan and weekly routine",
+            "number": 10,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/business-owners/capstone-your-one-month-plan-and-weekly-routine/"
+          }
+        ]
+      }
+    ]
+  },
+  "everyday-life": {
+    "id": "everyday-life",
+    "title": "AI for Everyday Life",
+    "shortTitle": "AI for Everyday Life",
+    "description": "Make sense of letters, compare prices and prepare questions for an appointment.",
+    "url": "/learn/everyday-life/",
+    "availableLessonIds": [
+      "letters-forms-and-official-messages",
+      "health-questions-and-preparing-for-appointments",
+      "money-shopping-and-comparing",
+      "food-home-and-family-planning",
+      "travel-and-translation",
+      "learning-anything-and-helping-children-learn"
+    ],
+    "levels": [
+      {
+        "id": "level-1",
+        "title": "Course lessons",
+        "number": 1,
+        "outcome": "Make sense of letters, compare prices and prepare questions for an appointment.",
+        "lessons": [
+          {
+            "id": "letters-forms-and-official-messages",
+            "title": "Letters, forms and official messages",
+            "number": 1,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/everyday-life/letters-forms-and-official-messages/"
+          },
+          {
+            "id": "health-questions-and-preparing-for-appointments",
+            "title": "Health questions and preparing for appointments",
+            "number": 2,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/everyday-life/health-questions-and-preparing-for-appointments/"
+          },
+          {
+            "id": "money-shopping-and-comparing",
+            "title": "Money, shopping and comparing",
+            "number": 3,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/everyday-life/money-shopping-and-comparing/"
+          },
+          {
+            "id": "food-home-and-family-planning",
+            "title": "Food, home and family planning",
+            "number": 4,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/everyday-life/food-home-and-family-planning/"
+          },
+          {
+            "id": "travel-and-translation",
+            "title": "Travel and translation",
+            "number": 5,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/everyday-life/travel-and-translation/"
+          },
+          {
+            "id": "learning-anything-and-helping-children-learn",
+            "title": "Learning anything, and helping children learn",
+            "number": 6,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/everyday-life/learning-anything-and-helping-children-learn/"
+          }
+        ]
+      }
+    ]
+  },
+  "work-and-careers": {
+    "id": "work-and-careers",
+    "title": "AI for Work and Careers",
+    "shortTitle": "AI for Work and Careers",
+    "description": "Turn your experience into a CV, prepare for interviews and organise everyday work.",
+    "url": "/learn/work-and-careers/",
+    "availableLessonIds": [
+      "your-career-brief",
+      "a-cv-that-fits-the-job",
+      "cover-letters-and-applications",
+      "interview-practice",
+      "email-and-messages-at-work",
+      "meetings-agendas-notes-and-follow-ups",
+      "reports-and-documents",
+      "spreadsheets-and-data",
+      "presentations",
+      "capstone-your-job-pack-and-your-ai-habits-at-work"
+    ],
+    "levels": [
+      {
+        "id": "level-1",
+        "title": "Course lessons",
+        "number": 1,
+        "outcome": "Turn your experience into a CV, prepare for interviews and organise everyday work.",
+        "lessons": [
+          {
+            "id": "your-career-brief",
+            "title": "Your career brief",
+            "number": 1,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/your-career-brief/"
+          },
+          {
+            "id": "a-cv-that-fits-the-job",
+            "title": "A CV that fits the job",
+            "number": 2,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/a-cv-that-fits-the-job/"
+          },
+          {
+            "id": "cover-letters-and-applications",
+            "title": "Cover letters and applications",
+            "number": 3,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/cover-letters-and-applications/"
+          },
+          {
+            "id": "interview-practice",
+            "title": "Interview practice",
+            "number": 4,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/interview-practice/"
+          },
+          {
+            "id": "email-and-messages-at-work",
+            "title": "Email and messages at work",
+            "number": 5,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/email-and-messages-at-work/"
+          },
+          {
+            "id": "meetings-agendas-notes-and-follow-ups",
+            "title": "Meetings: agendas, notes and follow-ups",
+            "number": 6,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/meetings-agendas-notes-and-follow-ups/"
+          },
+          {
+            "id": "reports-and-documents",
+            "title": "Reports and documents",
+            "number": 7,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/reports-and-documents/"
+          },
+          {
+            "id": "spreadsheets-and-data",
+            "title": "Spreadsheets and data",
+            "number": 8,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/spreadsheets-and-data/"
+          },
+          {
+            "id": "presentations",
+            "title": "Presentations",
+            "number": 9,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/presentations/"
+          },
+          {
+            "id": "capstone-your-job-pack-and-your-ai-habits-at-work",
+            "title": "Capstone: your job pack and your AI habits at work",
+            "number": 10,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/work-and-careers/capstone-your-job-pack-and-your-ai-habits-at-work/"
+          }
+        ]
+      }
+    ]
+  },
+  "students-and-teachers": {
+    "id": "students-and-teachers",
+    "title": "AI for Students and Teachers",
+    "shortTitle": "AI for Students and Teachers",
+    "description": "Build a study plan, practise recalling what you learned and check the sources behind a claim.",
+    "url": "/learn/students-and-teachers/",
+    "availableLessonIds": [
+      "a-tutor-not-a-ghostwriter",
+      "understanding-hard-topics",
+      "study-plans-and-revision",
+      "practice-questions-and-self-testing",
+      "research-and-sources",
+      "writing-with-feedback",
+      "for-teachers-and-tutors",
+      "capstone-your-study-system"
+    ],
+    "levels": [
+      {
+        "id": "level-1",
+        "title": "Course lessons",
+        "number": 1,
+        "outcome": "Build a study plan, practise recalling what you learned and check the sources behind a claim.",
+        "lessons": [
+          {
+            "id": "a-tutor-not-a-ghostwriter",
+            "title": "A tutor, not a ghostwriter",
+            "number": 1,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/students-and-teachers/a-tutor-not-a-ghostwriter/"
+          },
+          {
+            "id": "understanding-hard-topics",
+            "title": "Understanding hard topics",
+            "number": 2,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/students-and-teachers/understanding-hard-topics/"
+          },
+          {
+            "id": "study-plans-and-revision",
+            "title": "Study plans and revision",
+            "number": 3,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/students-and-teachers/study-plans-and-revision/"
+          },
+          {
+            "id": "practice-questions-and-self-testing",
+            "title": "Practice questions and self-testing",
+            "number": 4,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/students-and-teachers/practice-questions-and-self-testing/"
+          },
+          {
+            "id": "research-and-sources",
+            "title": "Research and sources",
+            "number": 5,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/students-and-teachers/research-and-sources/"
+          },
+          {
+            "id": "writing-with-feedback",
+            "title": "Writing with feedback",
+            "number": 6,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/students-and-teachers/writing-with-feedback/"
+          },
+          {
+            "id": "for-teachers-and-tutors",
+            "title": "For teachers and tutors",
+            "number": 7,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/students-and-teachers/for-teachers-and-tutors/"
+          },
+          {
+            "id": "capstone-your-study-system",
+            "title": "Capstone: your study system",
+            "number": 8,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/students-and-teachers/capstone-your-study-system/"
+          }
+        ]
+      }
+    ]
+  },
+  "creators": {
+    "id": "creators",
+    "title": "AI for Creators",
+    "shortTitle": "AI for Creators",
+    "description": "Plan a week of original posts, write scripts in your own voice and check what your footage shows.",
+    "url": "/learn/creators/",
+    "availableLessonIds": [
+      "ideas-and-your-own-voice",
+      "writing-scripts-captions-and-posts",
+      "creating-images",
+      "a-consistent-visual-look",
+      "voice-and-audio",
+      "short-video",
+      "rights-disclosure-and-honesty",
+      "capstone-a-one-week-content-pack"
+    ],
+    "levels": [
+      {
+        "id": "level-1",
+        "title": "Course lessons",
+        "number": 1,
+        "outcome": "Plan a week of original posts, write scripts in your own voice and check what your footage shows.",
+        "lessons": [
+          {
+            "id": "ideas-and-your-own-voice",
+            "title": "Ideas and your own voice",
+            "number": 1,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/creators/ideas-and-your-own-voice/"
+          },
+          {
+            "id": "writing-scripts-captions-and-posts",
+            "title": "Writing: scripts, captions and posts",
+            "number": 2,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/creators/writing-scripts-captions-and-posts/"
+          },
+          {
+            "id": "creating-images",
+            "title": "Creating images",
+            "number": 3,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/creators/creating-images/"
+          },
+          {
+            "id": "a-consistent-visual-look",
+            "title": "A consistent visual look",
+            "number": 4,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/creators/a-consistent-visual-look/"
+          },
+          {
+            "id": "voice-and-audio",
+            "title": "Voice and audio",
+            "number": 5,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/creators/voice-and-audio/"
+          },
+          {
+            "id": "short-video",
+            "title": "Short video",
+            "number": 6,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/creators/short-video/"
+          },
+          {
+            "id": "rights-disclosure-and-honesty",
+            "title": "Rights, disclosure and honesty",
+            "number": 7,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/creators/rights-disclosure-and-honesty/"
+          },
+          {
+            "id": "capstone-a-one-week-content-pack",
+            "title": "Capstone: a one-week content pack",
+            "number": 8,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/creators/capstone-a-one-week-content-pack/"
+          }
+        ]
+      }
+    ]
+  },
+  "advanced-ai": {
+    "id": "advanced-ai",
+    "title": "Advanced AI",
+    "shortTitle": "Advanced AI",
+    "description": "Design and test a repeatable workflow, including what needs your approval before it runs.",
+    "url": "/learn/advanced-ai/",
+    "availableLessonIds": [
+      "custom-instructions-and-memory",
+      "projects-and-custom-assistants",
+      "advanced-prompting",
+      "working-with-long-documents",
+      "research-modes",
+      "multi-step-workflows",
+      "agents-that-act-for-you",
+      "automation-without-code",
+      "a-first-taste-of-code",
+      "capstone-your-personal-ai-system"
+    ],
+    "levels": [
+      {
+        "id": "level-1",
+        "title": "Course lessons",
+        "number": 1,
+        "outcome": "Design and test a repeatable workflow, including what needs your approval before it runs.",
+        "lessons": [
+          {
+            "id": "custom-instructions-and-memory",
+            "title": "Custom instructions and memory",
+            "number": 1,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/custom-instructions-and-memory/"
+          },
+          {
+            "id": "projects-and-custom-assistants",
+            "title": "Projects and custom assistants",
+            "number": 2,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/projects-and-custom-assistants/"
+          },
+          {
+            "id": "advanced-prompting",
+            "title": "Advanced prompting",
+            "number": 3,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/advanced-prompting/"
+          },
+          {
+            "id": "working-with-long-documents",
+            "title": "Working with long documents",
+            "number": 4,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/working-with-long-documents/"
+          },
+          {
+            "id": "research-modes",
+            "title": "Research modes",
+            "number": 5,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/research-modes/"
+          },
+          {
+            "id": "multi-step-workflows",
+            "title": "Multi-step workflows",
+            "number": 6,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/multi-step-workflows/"
+          },
+          {
+            "id": "agents-that-act-for-you",
+            "title": "Agents that act for you",
+            "number": 7,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/agents-that-act-for-you/"
+          },
+          {
+            "id": "automation-without-code",
+            "title": "Automation without code",
+            "number": 8,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/automation-without-code/"
+          },
+          {
+            "id": "a-first-taste-of-code",
+            "title": "A first taste of code",
+            "number": 9,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/a-first-taste-of-code/"
+          },
+          {
+            "id": "capstone-your-personal-ai-system",
+            "title": "Capstone: your personal AI system",
+            "number": 10,
+            "estimatedMinutes": 12,
+            "publicationStatus": "published",
+            "url": "/learn/advanced-ai/capstone-your-personal-ai-system/"
+          }
+        ]
+      }
+    ]
   }
 }
