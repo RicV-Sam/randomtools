@@ -303,7 +303,7 @@ pageScript: |
     document.getElementById("pickerCount").textContent = pickerOptions.length ? pickerOptions.length + " option" + (pickerOptions.length === 1 ? "" : "s") + " on the wheel" : "No options added yet";
     document.getElementById("pickerChips").innerHTML = pickerOptions.map((option, index) => `
       <span class="picker-chip">
-        <span style="color:${PICKER_COLORS[index % PICKER_COLORS.length].bg};font-size:10px;">&bull;</span>
+        <span aria-hidden="true" class="wheel-swatch" style="background-color:${PICKER_COLORS[index % PICKER_COLORS.length].bg}"></span>
         ${escapePickerHtml(option)}
         <button type="button" onclick="removePickerOption(${index})" title="Remove option">x</button>
       </span>
@@ -411,9 +411,8 @@ pageScript: |
       pickerSpinning = false;
       document.getElementById("pickerSpinBtn").disabled = false;
       const winner = pickerWinnerAtPointer();
-      const index = pickerOptions.indexOf(winner);
       document.getElementById("pickerWinner").textContent = winner;
-      document.getElementById("pickerWinner").style.color = PICKER_COLORS[index % PICKER_COLORS.length].bg;
+      document.getElementById("pickerWinner").style.color = "var(--accent2)";
       document.getElementById("pickerSub").textContent = "Spin again or copy the result.";
       document.getElementById("pickerShareSummary").textContent = "Picker wheel result: " + winner;
       pickerHistory.unshift(winner);

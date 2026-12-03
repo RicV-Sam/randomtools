@@ -1,12 +1,13 @@
 ---
 layout: layouts/base.njk
+navBackHref: /learn/#courses
+navBackLabel: Course catalogue
 ---
 {% set course = learningCourses[courseId] %}
 {% set lessons = course.levels[0].lessons %}
 <main class="learn-page learn-lesson course-reader" data-progress-namespace="{{ course.id }}">
   <article class="learn-lesson__article">
     <header class="learn-lesson__header">
-      <a href="/learn/#courses">All courses</a>
       {% if lessonId %}
       <p class="learn-eyebrow"><a href="{{ course.url }}">{{ course.title }}</a> · Lesson {{ lessonNumber }} of {{ lessons.length }}</p>
       {% else %}
@@ -15,7 +16,16 @@ layout: layouts/base.njk
       <h1>{{ h1 | escape }}</h1>
       <p class="learn-lesson__lede">{{ description | escape }}</p>
     </header>
-    <div class="learn-lesson__content">{{ content | safe }}</div>
+    {% if lessonId %}
+    <nav class="reader-jumps" aria-label="On this page">
+      <a href="#example">Example</a><a href="#task">Your task</a><a href="#quick-check">Quick check</a>
+    </nav>
+    {% endif %}
+    <div class="learn-lesson__content">{{ content
+      | replace('<h2>Example</h2>', '<h2 id="example">Example</h2>')
+      | replace('<h2>Your task</h2>', '<h2 id="task">Your task</h2>')
+      | replace('<h2>Quick check</h2>', '<h2 id="quick-check">Quick check</h2>')
+      | safe }}</div>
     {% if lessonId %}
     <nav class="learn-lesson-nav" aria-label="Lesson navigation">
       {% if lessonNumber > 1 %}<a rel="prev" href="{{ lessons[lessonNumber - 2].url }}">← {{ lessons[lessonNumber - 2].title }}</a>{% endif %}

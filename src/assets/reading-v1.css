@@ -1,0 +1,124 @@
+/* Shared reading surfaces, loaded after the individual tool and guide styles. */
+:root {
+  color-scheme: light;
+  --paper: #fff;
+  --tint: #e7f0e9;
+  --rule: #c7d4cd;
+  --focus: #073f75;
+}
+
+html { scroll-padding-block-start: 6rem; }
+.nav .nav-logo { font: 750 1.5rem/1.15 var(--sans); letter-spacing: -.055em; }
+.nav :is(.nav-links, .home-nav-links) a, .nav .nav-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font: 600 .95rem/1.4 var(--sans);
+  color: var(--text2);
+}
+.nav a:hover, footer a:hover { text-decoration: underline; text-underline-offset: .2em; }
+body :is(a, button, summary, input, select, textarea, [role="button"]):focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
+}
+main :is(p, li, td) a:not([class]), footer p a, .breadcrumbs a {
+  text-decoration: underline;
+  text-underline-offset: .17em;
+}
+.wheel-swatch { display: inline-block; width: .7em; height: .7em; border: 1px solid var(--text2); border-radius: 50%; }
+input, progress { accent-color: var(--accent); }
+
+/* Keep reading and controls in the same typeface; reserve monospace for code. */
+.home-main, .learn-page { font-size: 1.125rem; line-height: 1.7; }
+.home-main :is(.home-eyebrow, .home-step, .home-kicker),
+.learn-page :is(.learn-eyebrow, .learn-kicker, .learn-course-nav__number) {
+  font: 700 .9rem/1.45 var(--sans);
+  color: var(--accent2);
+  text-transform: none;
+  letter-spacing: .015em;
+}
+.home-main :is(.home-button, .home-text-link), .learn-page .learn-button {
+  font: 650 1rem/1.5 var(--sans);
+  border-radius: .5rem;
+}
+.home-hero { grid-template-columns: minmax(0,1.25fr) minmax(19rem,.85fr); align-items: center; padding-block: clamp(2rem,6vw,5rem); }
+.home-hero h1 { max-width: 13ch; font-size: clamp(2.75rem,5.6vw,4.65rem); letter-spacing: -.048em; line-height: 1.03; }
+.home-hero .lede { max-width: 47ch; font-size: 1.2rem; }
+.home-main .home-button--primary, .home-main .home-button--primary:hover,
+.learn-page .learn-button--primary, .learn-page .learn-button--primary:hover {
+  color: white;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.home-main .home-button--primary:hover, .learn-page .learn-button--primary:hover { background: var(--accent2); }
+.home-exercise {
+  padding: clamp(1.25rem,3vw,2rem);
+  border: 1px solid var(--rule);
+  border-top: 5px solid var(--accent);
+  border-radius: .5rem;
+  background: var(--paper);
+  box-shadow: 0 .35rem 1.4rem rgba(26,55,46,.06);
+}
+.home-exercise h2 { margin: .55rem 0 1.1rem; font-size: 1.6rem; line-height: 1.2; letter-spacing: -.025em; }
+.home-exercise blockquote { margin: 0 0 1rem; padding-inline-start: 1rem; border-inline-start: 3px solid #b78332; font: italic 1.16rem/1.6 Georgia, serif; }
+.home-exercise > p:not(.home-eyebrow) { color: var(--text2); font-size: 1rem; }
+.home-exercise .home-text-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: .5rem; }
+.home-task-grid article, .home-link-list a { background: var(--paper); }
+.home-safety { background: var(--tint); }
+
+.learn-hub .learn-hero { padding-block: 1.5rem .25rem; }
+.learn-page .hub-section h2 { font: 700 clamp(1.5rem,3.5vw,2rem)/1.22 var(--sans); color: var(--text); text-transform: none; letter-spacing: -.028em; }
+.learn-hub #courses .hub-grid { gap: 1rem; }
+.learn-hub #courses .hub-card { position: relative; display: flex; flex-flow: column; gap: .55rem; padding: 1.25rem; border-radius: .6rem; }
+.learn-hub #courses .hub-card :is(p,h3) { margin: 0; }
+.learn-hub #courses .hub-card h3 { font-size: 1.25rem; }
+.learn-hub #courses .hub-card p { font-size: 1rem; color: var(--text2); line-height: 1.55; }
+.learn-hub #courses .hub-card .course-count { color: var(--accent2); font-size: .9rem; font-weight: 650; }
+.learn-hub #courses .hub-card a { text-decoration: underline; text-underline-offset: .18em; }
+.learn-hub #courses .hub-card a::after { content: ""; position: absolute; inset: 0; }
+.learn-hub #courses .hub-card:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+.learn-hub #courses .hub-grid + p { margin-top: 1.25rem; }
+.learn-page .learn-lesson__lede, .learn-page .learn-hero .lede { font-size: 1.15rem; line-height: 1.65; }
+.learn-page :is(.conversation, .account-guide), .conversation, .account-guide { --text2: #40565a; }
+.conversation-path small { color: #225e43; }
+.conversation .conversation-next, .conversation a.conversation-open { background: var(--accent); color: white; border-color: var(--accent); }
+.conversation .conversation-next:hover, .conversation a.conversation-open:hover { color: white; background: var(--accent2); }
+
+/* A single reading column for long lessons and the paper workbook. */
+.course-reader .learn-lesson__article {
+  max-width: 53rem;
+  padding: clamp(1.2rem,4vw,3.5rem);
+  margin-inline: auto;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: .65rem;
+}
+.course-reader .learn-lesson__header { margin-bottom: 1.4rem; }
+.course-reader h1 { font-size: clamp(2.1rem,4.6vw,3.35rem); }
+.course-reader :is(p,li) { max-width: 66ch; }
+.reader-jumps { display: flex; gap: .25rem 1.5rem; flex-wrap: wrap; padding-block: .3rem; margin: 0 0 1.75rem; border-block: 1px solid var(--rule); }
+.reader-jumps a, .workbook-jump a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; text-decoration: underline; }
+.course-reader pre { background: var(--tint); color: var(--text); border-color: var(--accent); border-radius: 0 .4rem .4rem 0; margin-block: .8rem 1.35rem; }
+.course-reader pre code { font: inherit; }
+.course-reader .reader-quiz { margin-top: 2rem; border-block-start: 2px solid var(--accent); }
+.course-reader .reader-quiz legend { margin-bottom: .5rem; }
+.course-reader .reader-quiz label { padding: .55rem .8rem; border: 1px solid var(--border2); border-radius: .4rem; margin-block: .35rem; }
+.course-reader .reader-quiz label:has(:checked) { background: var(--tint); border-color: var(--accent); box-shadow: inset 3px 0 var(--accent); }
+.course-reader .reader-quiz input { width: 1.1rem; height: 1.1rem; flex: none; }
+.course-reader summary { color: var(--accent2); font-weight: 650; }
+.course-reader details[open] { border-inline-start: 3px solid var(--accent); padding-inline: 1rem; background: var(--tint); padding-block: .3rem .8rem; }
+.workbook-jump a { font-size: 1rem; }
+.workbook h2[id^="exercise-"] { padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+@media (max-width: 760px) {
+  .home-main { overflow-wrap: anywhere; }
+  .home-hero { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .nav { position: static; }
+  html { scroll-padding-block-start: 1rem; }
+  .course-reader { padding-inline: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  .course-reader .learn-lesson__article { max-width: none; padding: 0; border: 0; }
+  .reader-jumps, .workbook-jump, body:has(.workbook) :is(.site-nav, .skip-link) { display: none; }
+}

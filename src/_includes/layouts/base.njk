@@ -73,20 +73,21 @@
 {%- endfor %}
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ stripped }}">
 {%- endif %}
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=20261203-light">
 {%- if jsonLd %}
 <script type="application/ld+json">
 {{ jsonLd | safe }}
 </script>
 {%- endif %}
 {%- if extraHead %}
-{{ extraHead | safe }}
+{{ extraHead | replace("/ai/assets/css/style.css", "/ai/assets/css/style.css?v=20261203-light") | safe }}
 {%- endif %}
 {%- if pageStyle %}
 <style>
 {{ pageStyle | safe }}
 </style>
 {%- endif %}
+<link rel="stylesheet" href="/assets/reading-v1.css">
 </head>
 <body>
 

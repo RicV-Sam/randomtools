@@ -1,4 +1,4 @@
-const CACHE = 'spinnit-v4';
+const CACHE = 'spinnit-v5';
 const OFFLINE_URL = '/offline.html';
 const ASSETS = [
   '/',
@@ -7,7 +7,8 @@ const ASSETS = [
   '/learn/',
   '/learn/ai-prompting/',
   OFFLINE_URL,
-  '/assets/style.css',
+  '/assets/style.css?v=20261203-light',
+  '/assets/reading-v1.css',
   '/manifest.json',
   '/icons/icon-192.png',
   '/icons/icon-512.png',

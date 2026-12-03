@@ -8,7 +8,7 @@ socialImageWidth: 1200
 socialImageHeight: 630
 socialImageAlt: "Spinnit AI Prompt Builder: build structured prompts for ChatGPT, Claude, and Gemini for free."
 permalink: "/tools/ai-prompt-builder/index.html"
-dateModified: "2026-07-22"
+dateModified: "2026-12-03"
 lang: en
 noAlternates: true
 publicationStatus: published
@@ -39,7 +39,7 @@ jsonLd: |-
   }
 pageStyle: |-
   /* Prompt Builder Page */
-  .pb-page { padding: 0 0 5rem; }
+  .pb-page { padding: 0 0 5rem; overflow-wrap: anywhere; }
 
   .pb-hero {
     padding: 3.5rem 2rem 2.5rem;
@@ -50,15 +50,13 @@ pageStyle: |-
   .pb-hero h1 {
     font-size: clamp(2rem, 5vw, 3rem);
     font-weight: 800;
-    background: linear-gradient(135deg, var(--accent, #a78bfa), var(--accent2, #60a5fa));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: var(--text);
     margin-bottom: 0.75rem;
   }
-  .pb-hero p { color: var(--text-muted, #aaa); font-size: 1.1rem; line-height: 1.7; max-width: 540px; margin: 0 auto 1.5rem; }
+  .pb-hero p { color: var(--text2); font-size: 1.1rem; line-height: 1.7; max-width: 540px; margin: 0 auto 1.5rem; }
   .pb-hero-actions { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
   .pb-btn-secondary {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
     padding: 0.55rem 1.25rem;
     border-radius: 9999px;
     font-size: 0.875rem;
@@ -66,11 +64,11 @@ pageStyle: |-
     cursor: pointer;
     transition: all 0.2s;
     border: 1px solid var(--border, rgba(255,255,255,0.15));
-    background: rgba(255,255,255,0.05);
+    background: var(--paper);
     color: var(--text, #fff);
     text-decoration: none;
   }
-  .pb-btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: var(--accent, #a78bfa); }
+  .pb-btn-secondary:hover { background: var(--tint); border-color: var(--accent, #a78bfa); }
 
   /* Builder grid */
   .pb-container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
@@ -81,21 +79,21 @@ pageStyle: |-
     gap: 2rem;
     align-items: start;
   }
-  @media (max-width: 780px) { .pb-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 780px) { .pb-grid { grid-template-columns: minmax(0, 1fr); } }
 
   /* Input panel */
   .pb-inputs { display: flex; flex-direction: column; gap: 1.25rem; }
 
   .pb-field {
-    background: rgba(255,255,255,0.04);
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--paper);
+    border: 1px solid var(--border2);
     border-radius: 14px;
     padding: 1.25rem 1.5rem;
     transition: border-color 0.2s, box-shadow 0.2s;
   }
   .pb-field:focus-within {
     border-color: var(--accent, #a78bfa);
-    box-shadow: 0 0 0 3px rgba(167,139,250,0.12);
+    box-shadow: 0 0 0 3px var(--accent-glow);
   }
   .pb-field-header { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.35rem; }
   .pb-step-badge {
@@ -103,8 +101,8 @@ pageStyle: |-
     border-radius: 50%;
     display: flex; align-items: center; justify-content: center;
     font-size: 0.7rem; font-weight: 700;
-    background: linear-gradient(135deg, var(--accent, #a78bfa), var(--accent2, #60a5fa));
-    color: #000; flex-shrink: 0;
+    background: var(--accent);
+    color: #fff; flex-shrink: 0;
   }
   .pb-field-label {
     font-size: 0.875rem;
@@ -113,8 +111,9 @@ pageStyle: |-
     letter-spacing: 0.06em;
     color: var(--text, #fff);
   }
-  .pb-field-hint { font-size: 0.8rem; color: var(--text-muted, #888); margin-bottom: 0.6rem; }
+  .pb-field-hint { font-size: .95rem; color: var(--text2); margin-bottom: 0.6rem; }
   .pb-field textarea {
+    min-width: 0;
     width: 100%;
     min-height: 72px;
     background: transparent;
@@ -122,32 +121,33 @@ pageStyle: |-
     outline: none;
     color: var(--text, #fff);
     font-family: inherit;
-    font-size: 0.925rem;
+    font-size: 1rem;
     line-height: 1.6;
     resize: vertical;
     padding: 0;
   }
-  .pb-field textarea::placeholder { color: rgba(255,255,255,0.3); }
+  .pb-field textarea::placeholder { color: var(--text3); }
 
   /* Preview panel */
   .pb-preview-panel {
     position: sticky;
     top: 1.5rem;
-    background: rgba(255,255,255,0.04);
-    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--paper);
+    border: 1px solid var(--border2);
     border-radius: 14px;
     overflow: hidden;
   }
   .pb-preview-header {
     padding: 1rem 1.5rem;
-    border-bottom: 1px solid rgba(255,255,255,0.08);
+    border-bottom: 1px solid var(--border2);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: rgba(255,255,255,0.03);
+    background: var(--tint);
   }
-  .pb-preview-title { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted, #888); }
-  .pb-char-count { font-size: 0.78rem; color: var(--text-muted, #777); }
+  .pb-preview-header { flex-wrap: wrap; gap: .4rem; }
+  .pb-preview-title { font-size: .95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text2); }
+  .pb-char-count { font-size: .9rem; color: var(--text2); }
 
   .pb-preview-body {
     padding: 1.25rem 1.5rem;
@@ -159,13 +159,13 @@ pageStyle: |-
     word-break: break-word;
     color: var(--text, #e2e8f0);
   }
-  .pb-preview-body.is-empty { color: rgba(255,255,255,0.25); font-style: italic; font-family: inherit; }
+  .pb-preview-body.is-empty { color: var(--text3); font-style: italic; font-family: inherit; }
 
   .pb-preview-tag { color: var(--accent, #a78bfa); font-weight: 700; }
 
   .pb-preview-actions {
     padding: 1rem 1.5rem;
-    border-top: 1px solid rgba(255,255,255,0.08);
+    border-top: 1px solid var(--border2);
     display: flex;
     flex-direction: column;
     gap: 0.6rem;
@@ -178,33 +178,34 @@ pageStyle: |-
     font-weight: 700;
     cursor: pointer;
     border: none;
-    background: linear-gradient(135deg, var(--accent, #a78bfa), var(--accent2, #60a5fa));
-    color: #000;
+    background: var(--accent);
+    color: #fff;
     transition: opacity 0.2s, transform 0.15s;
     letter-spacing: 0.01em;
   }
   .pb-copy-btn:hover { opacity: 0.88; transform: translateY(-1px); }
   .pb-copy-btn:active { transform: translateY(0); }
-  .pb-copy-btn.is-success { background: linear-gradient(135deg, #4ade80, #22c55e); }
+  .pb-copy-btn.is-success { background: var(--accent2); }
 
-  .pb-open-btns { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.5rem; }
+  .pb-open-btns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr)); gap: 0.5rem; }
   .pb-open-btn {
+    min-height: 44px;
     padding: 0.5rem 0.25rem;
     border-radius: 9999px;
-    font-size: 0.78rem;
+    font-size: .9rem;
     font-weight: 600;
     cursor: pointer;
-    border: 1px solid rgba(255,255,255,0.12);
-    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border2);
+    background: var(--paper);
     color: var(--text, #fff);
     text-align: center;
     text-decoration: none;
     transition: all 0.2s;
     display: flex; align-items: center; justify-content: center; gap: 0.3rem;
   }
-  .pb-open-btn:hover { background: rgba(255,255,255,0.1); border-color: var(--accent, #a78bfa); }
+  .pb-open-btn:hover { background: var(--tint); border-color: var(--accent, #a78bfa); }
 
-  .pb-privacy-note { font-size: 0.74rem; color: var(--text-muted, #666); text-align: center; margin-top: 0.25rem; }
+  .pb-privacy-note { font-size: .9rem; color: var(--text2); text-align: center; margin-top: 0.25rem; }
 
   /* Info strip below builder */
   .pb-info-strip {
@@ -220,17 +221,17 @@ pageStyle: |-
   }
   .pb-info-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
     gap: 1rem;
   }
   .pb-info-card {
-    background: rgba(255,255,255,0.04);
-    border: 1px solid rgba(255,255,255,0.08);
+    background: var(--paper);
+    border: 1px solid var(--border2);
     border-radius: 12px;
     padding: 1.25rem 1.5rem;
   }
   .pb-info-card h3 { font-size: 0.875rem; font-weight: 700; margin-bottom: 0.35rem; color: var(--accent, #a78bfa); }
-  .pb-info-card p { font-size: 0.85rem; color: var(--text-muted, #999); line-height: 1.55; margin: 0; }
+  .pb-info-card p { font-size: 1rem; color: var(--text2); line-height: 1.55; margin: 0; }
 
   .pb-course-cta {
     max-width: 640px;
@@ -238,13 +239,13 @@ pageStyle: |-
     padding: 0 1.5rem;
     text-align: center;
   }
-  .pb-course-cta p { color: var(--text-muted, #aaa); margin-bottom: 1rem; }
+  .pb-course-cta p { color: var(--text2); margin-bottom: 1rem; }
 ---
 <main class="pb-page">
   <header class="pb-hero">
     <p class="learn-eyebrow">Free tool &middot; No account needed</p>
     <h1>AI Prompt Builder</h1>
-    <p>Build a structured prompt using the 4-part framework from the course. Fill in the fields and your prompt assembles live, ready to copy into any AI assistant.</p>
+    <p>Describe what you want help with. Start with the task or load the example to see a finished prompt. You can leave any field blank.</p>
     <div class="pb-hero-actions">
       <button class="pb-btn-secondary" id="pb-load-example" type="button">Load an example</button>
       <button class="pb-btn-secondary" id="pb-clear-all" type="button">Clear all</button>
@@ -261,13 +262,13 @@ pageStyle: |-
         <div class="pb-field">
           <div class="pb-field-header">
             <span class="pb-step-badge" aria-hidden="true">1</span>
-            <label class="pb-field-label" for="pb-role">Role / Persona</label>
+            <label class="pb-field-label" for="pb-role">Role (optional)</label>
           </div>
-          <p class="pb-field-hint" id="pb-role-hint">Who should the AI act as? Give it a relevant expert identity.</p>
+          <p class="pb-field-hint" id="pb-role-hint">What kind of help would you like? A role can guide the wording.</p>
           <textarea
             id="pb-role"
             name="pb-role"
-            placeholder="e.g. senior UX designer, experienced HR manager, high school science teacher"
+            placeholder="For example, a helpful writing tutor"
             rows="2"
             autocomplete="off"
             spellcheck="true"
@@ -283,7 +284,7 @@ pageStyle: |-
           <textarea
             id="pb-task"
             name="pb-task"
-            placeholder="e.g. write a 3-email onboarding sequence, summarise this meeting transcript, explain this formula"
+            placeholder="For example, draft a short email asking about a class"
             rows="3"
             autocomplete="off"
             spellcheck="true"
@@ -293,13 +294,13 @@ pageStyle: |-
         <div class="pb-field">
           <div class="pb-field-header">
             <span class="pb-step-badge" aria-hidden="true">3</span>
-            <label class="pb-field-label" for="pb-context">Context &amp; Background</label>
+            <label class="pb-field-label" for="pb-context">Background</label>
           </div>
-          <p class="pb-field-hint" id="pb-context-hint">What essential facts, audience details, or constraints does the AI need? Include negative constraints (what NOT to do or assume).</p>
+          <p class="pb-field-hint" id="pb-context-hint">What details will help? Use made-up names and leave out private information.</p>
           <textarea
             id="pb-context"
             name="pb-context"
-            placeholder="e.g. target audience: first-time managers at companies of 50-200 people. Do NOT use jargon. Do NOT assume prior HR experience."
+            placeholder="For example, the notice gives the date but leaves out the start time."
             rows="4"
             autocomplete="off"
             spellcheck="true"
@@ -309,7 +310,7 @@ pageStyle: |-
         <div class="pb-field">
           <div class="pb-field-header">
             <span class="pb-step-badge" aria-hidden="true">4</span>
-            <label class="pb-field-label" for="pb-output">Output Format</label>
+            <label class="pb-field-label" for="pb-output">How should the answer look?</label>
           </div>
           <p class="pb-field-hint" id="pb-output-hint">Specify format, length, and structure. The more specific, the more usable the response.</p>
           <textarea
@@ -331,7 +332,7 @@ pageStyle: |-
           <span class="pb-char-count" id="pb-char-count" aria-label="Character count">0 characters</span>
         </div>
         <div class="pb-preview-body is-empty" id="pb-preview" aria-label="Assembled prompt text">
-Start filling in the fields on the left and your structured prompt will appear here.</div>
+Type in any field to see your prompt here.</div>
         <div class="pb-preview-actions">
           <button class="pb-copy-btn" id="pb-copy" type="button" aria-live="polite">Copy prompt</button>
           <div class="pb-open-btns" aria-label="Open in AI assistant">
@@ -357,7 +358,7 @@ Start filling in the fields on the left and your structured prompt will appear h
       <div class="pb-info-grid">
         <div class="pb-info-card">
           <h3>1. Role</h3>
-          <p>Calibrates the AI's expertise, vocabulary, and perspective. Without it, the AI responds as a generic assistant.</p>
+          <p>Suggests a style of help, such as a writing tutor. A role does not give the assistant a qualification.</p>
         </div>
         <div class="pb-info-card">
           <h3>2. Task</h3>
@@ -395,10 +396,10 @@ Start filling in the fields on the left and your structured prompt will appear h
   var copyBtn  = document.getElementById('pb-copy');
 
   var EXAMPLE = {
-    role:   'senior product marketing manager',
-    task:   'Write a 3-email onboarding drip sequence for new free-trial users of our B2B project management tool',
-    ctx:    'Target audience: small business owners (5-20 employees) with no technical background. Key benefit to emphasise: saves 4+ hours per week. Do NOT use technical jargon. Do NOT promise specific ROI figures.',
-    output: 'Return 3 separate emails, each with: Subject line, 150-word body, and a single CTA link placeholder [CTA_URL]. Label each email: Day 1, Day 3, Day 7.'
+    role:   'helpful writing tutor',
+    task:   'Draft a short email confirming my place at a photography afternoon and asking what time it starts.',
+    ctx:    'This is a practice email. The fictional notice says the session is on 18 March and asks me to reply by 6 March. It gives no start time.',
+    output: 'Give me a subject line and two short sentences. Keep it friendly and sign off with [name].'
   };
 
   function assemble() {
@@ -408,7 +409,7 @@ Start filling in the fields on the left and your structured prompt will appear h
     var output = (outputEl.value || '').trim();
 
     if (!role && !task && !ctx && !output) {
-      preview.textContent = 'Start filling in the fields on the left and your structured prompt will appear here.';
+      preview.textContent = 'Type in any field to see your prompt here.';
       preview.classList.add('is-empty');
       charCount.textContent = '0 characters';
       return;
