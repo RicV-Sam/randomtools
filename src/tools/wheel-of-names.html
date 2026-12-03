@@ -132,7 +132,6 @@ pageStyle: |
     display: flex;
     align-items: center;
     gap: 6px;
-    animation: pop 0.2s ease;
   }
   .chip-remove {
     cursor: pointer;
@@ -219,7 +218,7 @@ pageScript: |
     count.textContent = names.length ? `${names.length} name${names.length !== 1 ? 's' : ''} on the wheel` : 'No names added yet';
     container.innerHTML = names.map((n, i) => `
       <span class="name-chip">
-        <span style="color:${COLORS[i % COLORS.length].bg};font-size:10px;">●</span>
+        <span aria-hidden="true" class="wheel-swatch" style="background-color:${COLORS[i % COLORS.length].bg}"></span>
         ${escHtml(n)}
         <button class="chip-remove" onclick="removeName(${i})" title="Remove">✕</button>
       </span>`).join('');
@@ -324,11 +323,9 @@ pageScript: |
         spinning = false;
         document.getElementById('spinBtn').disabled = false;
         const winner = getWinner();
-        const winIdx = names.indexOf(winner);
-        const winColor = COLORS[winIdx % COLORS.length].bg;
         const el = document.getElementById('winnerDisplay');
         el.textContent = winner;
-        el.style.color = winColor;
+        el.style.color = 'var(--accent2)';
         document.getElementById('winnerSub').textContent = '🎉 Spin again to pick another';
       }
     }

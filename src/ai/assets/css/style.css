@@ -1,20 +1,16 @@
 :root {
-  --bg: #090d18;
-  --bg-elevated: #11182a;
-  --bg-muted: #0e1424;
-  --panel: rgba(15, 21, 37, 0.88);
-  --panel-strong: rgba(12, 18, 32, 0.96);
-  --line: rgba(176, 196, 222, 0.14);
-  --line-strong: rgba(176, 196, 222, 0.22);
-  --text: #ecf2ff;
-  --text-soft: #aeb9d1;
-  --text-muted: #8793ae;
-  --accent: #74c0fc;
-  --accent-strong: #4dabf7;
-  --accent-soft: rgba(116, 192, 252, 0.14);
-  --success: #96f2d7;
-  --shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-  --radius-lg: 28px;
+  --bg-elevated: var(--bg2);
+  --bg-muted: var(--bg3);
+  --panel: var(--bg2);
+  --panel-strong: var(--bg2);
+  --line: var(--border);
+  --line-strong: var(--border2);
+  --text-soft: var(--text2);
+  --text-muted: var(--text3);
+  --accent-strong: var(--accent2);
+  --accent-soft: var(--bg3);
+  --success: #225e43;
+  --shadow: 0 6px 20px rgba(26,55,46,.07);
   --radius-md: 18px;
   --radius-sm: 12px;
   --content-width: 1180px;
@@ -33,12 +29,9 @@ html {
 
 body {
   margin: 0;
-  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  font-family: var(--sans);
   color: var(--text);
-  background:
-    radial-gradient(circle at top left, rgba(116, 192, 252, 0.1), transparent 30%),
-    radial-gradient(circle at top right, rgba(150, 242, 215, 0.08), transparent 28%),
-    linear-gradient(180deg, #0a1020 0%, #090d18 42%, #070b14 100%);
+  background: var(--bg);
   line-height: 1.65;
 }
 
@@ -49,7 +42,7 @@ a {
 
 a:hover,
 a:focus-visible {
-  color: #9ed2ff;
+  color: var(--text);
 }
 
 img {
@@ -75,7 +68,7 @@ table {
   top: 0;
   z-index: 10;
   backdrop-filter: blur(14px);
-  background: rgba(9, 13, 24, 0.76);
+  background: var(--bg2);
   border-bottom: 1px solid var(--line);
 }
 
@@ -121,8 +114,8 @@ table {
   width: 2.8rem;
   height: 2.8rem;
   border-radius: 14px;
-  background: linear-gradient(135deg, var(--accent), #9eeaf9);
-  color: #08101d;
+  background: var(--accent);
+  color: #fff;
   font-weight: 700;
   letter-spacing: 0.04em;
 }
@@ -219,13 +212,18 @@ table {
 }
 
 .button-primary {
-  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
-  color: #08101d;
+  background: var(--accent);
+  color: #fff;
+}
+
+.button-primary:hover, .button-primary:focus-visible {
+  background: var(--accent2);
+  color: #fff;
 }
 
 .button-secondary {
   background: transparent;
-  border-color: rgba(116, 192, 252, 0.32);
+  border-color: var(--border);
   color: var(--text);
 }
 
@@ -250,7 +248,7 @@ table {
 .panel-card {
   padding: 1.4rem;
   border-radius: calc(var(--radius-lg) - 8px);
-  background: linear-gradient(180deg, rgba(116, 192, 252, 0.08), rgba(10, 15, 28, 0.68));
+  background: var(--bg3);
 }
 
 .panel-label,
@@ -274,9 +272,9 @@ table {
 }
 
 .section-muted {
-  background: linear-gradient(180deg, rgba(12, 18, 32, 0.72), rgba(8, 12, 22, 0.25));
-  border-top: 1px solid rgba(176, 196, 222, 0.08);
-  border-bottom: 1px solid rgba(176, 196, 222, 0.08);
+  background: var(--bg3);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
 .section-heading {
@@ -331,7 +329,7 @@ table {
   padding: 0.3rem 0.65rem;
   border-radius: 999px;
   background: var(--accent-soft);
-  color: #bfe2ff;
+  color: var(--accent2);
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -367,7 +365,7 @@ table {
 .ai-commercial-note .container {
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  background: rgba(12, 18, 31, 0.84);
+  background: var(--bg2);
   box-shadow: var(--shadow);
   padding: 1rem 1.2rem;
 }
@@ -385,7 +383,7 @@ table {
 .status-row {
   padding: 0.95rem 1.2rem;
   border-radius: var(--radius-md);
-  background: linear-gradient(180deg, rgba(116, 192, 252, 0.08), rgba(11, 16, 29, 0.9));
+  background: var(--bg3);
 }
 
 .status-row p {
@@ -399,7 +397,7 @@ table {
 
 .site-footer {
   border-top: 1px solid var(--line);
-  background: rgba(7, 11, 20, 0.9);
+  background: var(--bg2);
 }
 
 .footer-links {
@@ -416,7 +414,7 @@ table {
 }
 
 .footer-meta {
-  border-top: 1px solid rgba(176, 196, 222, 0.08);
+  border-top: 1px solid var(--border);
 }
 
 .page-main {
@@ -430,7 +428,7 @@ table {
 }
 
 .breadcrumb-wrap {
-  background: rgba(12, 18, 31, 0.88);
+  background: var(--bg2);
 }
 
 .breadcrumb {
@@ -447,7 +445,7 @@ table {
 }
 
 .page-intro {
-  background: linear-gradient(180deg, rgba(116, 192, 252, 0.06), rgba(10, 15, 28, 0.85));
+  background: var(--bg3);
 }
 
 .article-layout {
@@ -481,7 +479,7 @@ table {
 
 .summary-list div {
   padding-bottom: 0.9rem;
-  border-bottom: 1px solid rgba(176, 196, 222, 0.08);
+  border-bottom: 1px solid var(--border);
 }
 
 .summary-list div:last-child {
@@ -523,7 +521,7 @@ table {
   padding: 0.35rem 0.7rem;
   border-radius: 999px;
   border: 1px solid var(--line-strong);
-  background: rgba(116, 192, 252, 0.08);
+  background: var(--bg3);
   color: var(--text-soft);
   font-size: 0.84rem;
 }
@@ -541,7 +539,7 @@ table {
   padding: 1.2rem 1.25rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  background: rgba(12, 18, 31, 0.8);
+  background: var(--bg2);
   box-shadow: var(--shadow);
 }
 
@@ -570,7 +568,7 @@ table {
 
 .related-pages {
   margin-top: 2.75rem;
-  background: linear-gradient(180deg, rgba(116, 192, 252, 0.05), rgba(11, 16, 29, 0.96));
+  background: var(--bg3);
 }
 
 .related-pages p {
@@ -581,7 +579,7 @@ table {
   overflow-x: auto;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  background: rgba(13, 19, 34, 0.76);
+  background: var(--bg2);
 }
 
 .decision-grid,
@@ -611,12 +609,12 @@ table {
   padding: 1.25rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
-  background: rgba(12, 18, 31, 0.82);
+  background: var(--bg2);
   box-shadow: var(--shadow);
 }
 
 .path-card {
-  background: linear-gradient(180deg, rgba(116, 192, 252, 0.08), rgba(10, 15, 28, 0.9));
+  background: var(--bg3);
 }
 
 .decision-card h3,
@@ -629,7 +627,7 @@ table {
 }
 
 .verdict-box {
-  background: linear-gradient(180deg, rgba(116, 192, 252, 0.1), rgba(10, 15, 28, 0.92));
+  background: var(--bg3);
 }
 
 .verdict-box p:last-child,
@@ -702,7 +700,7 @@ table {
   padding: 0.45rem 0.8rem;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
-  background: rgba(116, 192, 252, 0.08);
+  background: var(--bg3);
   color: var(--text);
   font-size: 0.92rem;
   font-weight: 700;
@@ -743,12 +741,12 @@ td {
   padding: 0.95rem 1rem;
   text-align: left;
   vertical-align: top;
-  border-bottom: 1px solid rgba(176, 196, 222, 0.08);
+  border-bottom: 1px solid var(--border);
 }
 
 thead th {
   color: var(--text);
-  background: rgba(116, 192, 252, 0.08);
+  background: var(--bg3);
 }
 
 tbody td,

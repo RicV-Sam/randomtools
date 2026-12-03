@@ -65,10 +65,7 @@ pageStyle: |
   .home-button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:.75rem 1rem; border:1px solid var(--border2); border-radius:var(--radius); color:var(--text); font-family:var(--mono); font-size:.8rem; font-weight:700; }
   .home-button--primary { border-color:var(--accent2); background:var(--accent2); color:var(--bg); }
   .home-button:hover { border-color:var(--accent2); color:var(--text); }
-  .home-button--primary:hover { background:#c4b5fd; color:var(--bg); }
-  .home-reassurance { padding:1.25rem 0 1.25rem 1.25rem; border-left:3px solid var(--accent2); }
-  .home-reassurance strong { display:block; margin-bottom:.55rem; font-size:1.05rem; }
-  .home-reassurance p { color:var(--text2); font-size:.95rem; line-height:1.7; }
+  .home-button--primary:hover { background:var(--accent2); color:var(--bg); }
   .home-section { padding:3.5rem 0; border-top:1px solid var(--border); scroll-margin-top:6rem; }
   .home-section-head { display:grid; grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr); gap:clamp(1.5rem,6vw,5rem); margin-bottom:2rem; }
   .home-section h2 { margin:.5rem 0 0; font-size:clamp(1.7rem,4vw,2.65rem); letter-spacing:-.035em; line-height:1.08; text-wrap:balance; }
@@ -132,24 +129,26 @@ pageScript: |
 <main class="home-main">
   <section class="home-hero" aria-labelledby="home-title">
     <div>
-      <p class="home-eyebrow">Practical AI, explained simply</p>
-      <h1 id="home-title">Everyday AI, made clear for over 50s.</h1>
-      <p class="lede">Try a five-minute letter exercise, or choose a free course in everyday AI, work, study or business. Practise at your own pace.</p>
+      <p class="home-eyebrow">Free AI courses for beginners</p>
+      <h1 id="home-title">Learn AI for everyday life.</h1>
+      <p class="lede">Learn how to write a useful prompt, check an answer and decide what to trust. Start from scratch with our over-50s guide or choose from seven free courses.</p>
       <div class="home-actions">
-        <a class="home-button home-button--primary" href="/learn/#courses">Explore the free AI courses</a>
-        <a class="home-button" href="/learn/everyday-life/letters-forms-and-official-messages/#letter-challenge">Try the letter challenge</a>
+        <a class="home-button home-button--primary" href="/learn/#courses">Browse the courses</a>
+        <a class="home-button" href="/ai-for-over-50s/">Start with the over-50s guide</a>
       </div>
-      <p class="home-text-link">Looking for wheels, dice or random pickers? <a href="/tools/">Browse the free random tools →</a></p>
     </div>
-    <aside class="home-reassurance" aria-label="Who this learning is for">
-      <strong>One useful task at a time.</strong>
-      <p>The guides and five-lesson course are free, with no Spinnit account required. Follow them at your own pace. All beginners are welcome.</p>
+    <aside class="home-exercise" aria-labelledby="try-letter">
+      <p class="home-eyebrow">Five-minute exercise</p>
+      <h2 id="try-letter">Spot the wrong deadline</h2>
+      <blockquote>“We’ve reserved a place for you at the photography afternoon on 18 March. Please reply by 6 March if you want to keep your place.”</blockquote>
+      <p>An AI summary says to reply by 18 March. Which words would you check?</p>
+      <a class="home-text-link" href="/learn/everyday-life/letters-forms-and-official-messages/#letter-challenge">Try the letter challenge &rarr;</a>
     </aside>
   </section>
 
   <section class="home-section" aria-labelledby="start-heading">
     <div class="home-section-head">
-      <div><p class="home-kicker">A clear place to begin</p><h2 id="start-heading">Three steps from curious to confident</h2></div>
+      <div><h2 id="start-heading">How to get started</h2></div>
       <p class="home-section-intro">You do not need to learn everything about AI. Begin with what it can and cannot do, practise one useful task, then learn how to check the answer before relying on it.</p>
     </div>
     <div class="home-path">
@@ -189,7 +188,7 @@ pageScript: |
 
   <section class="home-section" aria-labelledby="continue-heading">
     <div class="home-section-head">
-      <div><p class="home-kicker">When you are ready</p><h2 id="continue-heading">Keep learning by doing</h2></div>
+      <div><h2 id="continue-heading">More ways to practise</h2></div>
       <p class="home-section-intro">The learning path stays practical: short lessons first, a simple prompt-building tool next, then independent reviews when you want help choosing an AI service.</p>
     </div>
     <div class="home-link-list">
