@@ -1,0 +1,14 @@
+<section class="hub-section" id="courses" aria-labelledby="courses-title">
+  <h2 id="courses-title">Free AI courses</h2>
+  <div class="hub-grid">
+    {% for id in ["foundation", "everyday-life", "work-and-careers", "business-owners", "students-and-teachers", "creators", "advanced-ai"] %}
+    {% set course = learningCourses[id] %}
+    <article class="hub-card">
+      <h3><a href="{{ course.url }}">{{ course.title }}</a></h3>
+      <p>{{ course.description }}</p>
+      <p>{{ course.availableLessonIds.length }} lessons</p>
+    </article>
+    {% endfor %}
+  </div>
+  <p><a class="learn-button" href="/learn/everyday-life/letters-forms-and-official-messages/#letter-challenge">Try the letter challenge</a> <a class="learn-button" href="/ai-practice-workbook/">Open the practice workbook</a></p>
+</section>

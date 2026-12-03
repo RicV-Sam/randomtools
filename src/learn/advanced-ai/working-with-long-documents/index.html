@@ -1,0 +1,71 @@
+---
+layout: "layouts/course-reader.njk"
+title: "Working with long documents | Spinnit"
+description: "Get accurate answers from long documents and long conversations."
+canonical: "https://spinnit.site/learn/advanced-ai/working-with-long-documents/"
+permalink: "/learn/advanced-ai/working-with-long-documents/index.html"
+dateModified: "2026-12-03"
+lang: "en"
+noAlternates: true
+publicationStatus: "published"
+contentType: "lesson"
+h1: "Working with long documents"
+jsonLd: "{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"name\":\"Working with long documents\",\"description\":\"Get accurate answers from long documents and long conversations.\",\"url\":\"https://spinnit.site/learn/advanced-ai/working-with-long-documents/\",\"inLanguage\":\"en\",\"isAccessibleForFree\":true,\"provider\":{\"@type\":\"Organization\",\"name\":\"Spinnit\",\"url\":\"https://spinnit.site/\"},\"dateModified\":\"2026-12-03\"}"
+courseId: "advanced-ai"
+levelId: "level-1"
+levelNumber: 1
+levelTitle: "Course lessons"
+lessonId: "working-with-long-documents"
+lessonNumber: 4
+estimatedMinutes: 12
+learningObjectives: ["Get accurate answers from long documents and long conversations."]
+---
+<p>Every AI tool has a limit on how much text it can consider at once, called the context window. Tools differ widely, and free plans often have smaller limits or caps on file uploads. When you go past the limit, or even get near it, the tool may quietly ignore or forget parts. Answers get vaguer and errors rise.</p>
+<p><strong>Signs you have hit the limit:</strong> the AI forgets an instruction you gave earlier, contradicts itself, or gives general answers about a specific document.</p>
+<p><strong>Good habits:</strong></p>
+<ul>
+<li><strong>One job per chat.</strong> Start a new chat for a new document or topic.</li>
+<li><strong>Ask for a summary to carry forward.</strong> When a chat gets long, ask: &quot;Summarise everything we have decided so far in a form I can paste into a new chat.&quot; Then start fresh with that summary.</li>
+<li><strong>Split big documents.</strong> Work chapter by chapter. Summarise each part, then combine the summaries.</li>
+<li><strong>Ask for quotes.</strong> Tell the AI to quote the exact passage that supports each answer and to say where it is. Then find that passage yourself. If it cannot quote it, do not trust the answer.</li>
+<li><strong>Ask specific questions.</strong> &quot;What does section 4 say about notice periods?&quot; works better than &quot;Summarise this contract.&quot;</li>
+<li><strong>Say what to do when the answer is not there.</strong> Add: &quot;If the document does not say, tell me. Do not use outside knowledge.&quot;</li>
+</ul>
+<p><strong>Tools built for your own documents.</strong> Some free tools are designed to answer only from sources you upload and to show where each answer came from. They suit study notes, reports and manuals well.</p>
+<p>A summary is somebody else's reading of the document. For anything that matters, such as a contract, a policy or a medical report, read the key sections yourself.</p>
+<h2>Example</h2>
+<pre><code>I have pasted a long document below, between the markers. Answer only from this document. For each answer, quote the exact sentence you relied on and give the section heading. If the document does not answer a question, say &quot;not stated in the document&quot;. Do not use outside knowledge.
+
+Questions: [your questions]
+
+DOCUMENT START
+[paste]
+DOCUMENT END
+</code></pre>
+<h2>Your task</h2>
+<p>Take a long document you need to understand. Ask five specific questions with the prompt above. Find each quoted passage in the original and check that it says what the AI claims. Note how many of the five were accurate.</p>
+<h2>Try it on paper — Read an amendment alongside the original</h2>
+<p>Fictional hall guide, section 2: ‘Doors open at 9. Bring your booking email.’ Amendment, section A: ‘For Saturday workshops only, doors open at 10. All entry requirements still apply.’ The draft summary says all events now open at 10.</p>
+<p>Write a two-row answer for a Saturday workshop and a Tuesday talk. Beside each time, record the section that supports it. Include the unchanged entry requirement.</p>
+<details><summary>Compare your answer</summary><p>Saturday workshop: 10, section A. Tuesday talk: 9, section 2. Both require the booking email, from section 2, retained by A. The amendment changes one time for one group.</p></details>
+<section class="reader-quiz"><h2>Quick check</h2>
+<fieldset><legend>1. What is a context window?</legend>
+<label><input type="radio" name="q1" value="0"> The amount of text the AI can consider at once</label>
+<label><input type="radio" name="q1" value="1"> The chat screen</label>
+<label><input type="radio" name="q1" value="2"> The time limit on a chat</label>
+</fieldset>
+<details><summary>Check answer 1</summary><p>The amount of text the AI can consider at once</p></details>
+<fieldset><legend>2. A long chat starts forgetting your earlier instructions. What do you do?</legend>
+<label><input type="radio" name="q2" value="0"> Repeat everything in capitals</label>
+<label><input type="radio" name="q2" value="1"> Ask for a summary and continue in a new chat</label>
+<label><input type="radio" name="q2" value="2"> Keep going</label>
+</fieldset>
+<details><summary>Check answer 2</summary><p>Ask for a summary and continue in a new chat</p></details>
+<fieldset><legend>3. A Saturday concert is added. Which time does this text support?</legend>
+<label><input type="radio" name="q3" value="0"> 10, because it is Saturday</label>
+<label><input type="radio" name="q3" value="1"> Unknown, because the amendment replaces section 2</label>
+<label><input type="radio" name="q3" value="2"> 9, because the exception covers workshops</label>
+</fieldset>
+<details><summary>Check answer 3</summary><p>9, because the exception covers workshops</p><p>Both ‘Saturday’ and ‘workshop’ are conditions of the exception.</p>
+</details>
+</section>

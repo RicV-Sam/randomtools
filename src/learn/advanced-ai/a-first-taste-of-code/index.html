@@ -1,0 +1,55 @@
+---
+layout: "layouts/course-reader.njk"
+title: "A first taste of code | Spinnit"
+description: "Build a small working tool with AI, without knowing how to program."
+canonical: "https://spinnit.site/learn/advanced-ai/a-first-taste-of-code/"
+permalink: "/learn/advanced-ai/a-first-taste-of-code/index.html"
+dateModified: "2026-12-03"
+lang: "en"
+noAlternates: true
+publicationStatus: "published"
+contentType: "lesson"
+h1: "A first taste of code"
+jsonLd: "{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"name\":\"A first taste of code\",\"description\":\"Build a small working tool with AI, without knowing how to program.\",\"url\":\"https://spinnit.site/learn/advanced-ai/a-first-taste-of-code/\",\"inLanguage\":\"en\",\"isAccessibleForFree\":true,\"provider\":{\"@type\":\"Organization\",\"name\":\"Spinnit\",\"url\":\"https://spinnit.site/\"},\"dateModified\":\"2026-12-03\"}"
+courseId: "advanced-ai"
+levelId: "level-1"
+levelNumber: 1
+levelTitle: "Course lessons"
+lessonId: "a-first-taste-of-code"
+lessonNumber: 9
+estimatedMinutes: 12
+learningObjectives: ["Build a small working tool with AI, without knowing how to program."]
+---
+<p>AI tools can write computer code from a plain description. That means you can now make small tools for yourself: a calculator for your pricing, a tip splitter, a countdown page, a simple quiz. Many chatbots can also run and show what they build inside the chat, so you see it working at once.</p>
+<p><strong>Start very small.</strong> One screen, one job. &quot;A page where I enter the cost price and my margin, and it shows the selling price.&quot; Small tools succeed. Big ideas described in one prompt fail.</p>
+<p><strong>Describe it like a product.</strong> Who uses it, what they enter, what they see, and one example with real numbers and the result you expect.</p>
+<p><strong>Build in steps.</strong> Get the simplest version working. Then add one feature at a time: &quot;Add a button to copy the result.&quot; &quot;Make it work well on a phone.&quot; If something breaks, say exactly what you did and what happened, and paste any error message.</p>
+<p><strong>Test it yourself.</strong> Try normal values, zero, a blank box, a very large number, and letters where numbers belong. Compare the results with a calculator. AI-written code often works for the obvious case and fails at the edges.</p>
+<p><strong>Ask it to explain.</strong> &quot;Explain what each part of this code does, in plain language.&quot; You will learn quickly, and you will spot nonsense sooner.</p>
+<p><strong>Know the limits.</strong> Test a small personal tool with made-up data before relying on it. Anything that handles other people's personal data, payments, logins or passwords needs a real developer to review it. AI-written code can contain security holes that a beginner cannot see.</p>
+<p><strong>Spreadsheets count.</strong> A formula or a small script for a spreadsheet is code too, and often the most useful kind.</p>
+<h2>Example</h2>
+<pre><code>Build me a simple web page tool. Purpose: work out a selling price. I enter: cost price, and the profit margin I want as a percentage. It shows: the selling price and the profit in money. Example: cost 80 and margin 20% should give a selling price of 100 and a profit of 20. Make it clear and usable on a phone. Handle blank or non-number input with a friendly message. Then explain in plain language how it works.
+</code></pre>
+<h2>Your task</h2>
+<p>Think of a small calculation or check you do often. Describe it using the pattern above and have an AI build it. Test it with five inputs, including a blank and a silly one. Ask for one improvement. Then ask the AI to explain the code.</p>
+<section class="reader-quiz"><h2>Quick check</h2>
+<fieldset><legend>1. What is the best size for a first tool?</legend>
+<label><input type="radio" name="q1" value="0"> A full app with many screens</label>
+<label><input type="radio" name="q1" value="1"> One screen that does one job</label>
+<label><input type="radio" name="q1" value="2"> Whatever the AI suggests</label>
+</fieldset>
+<details><summary>Check answer 1</summary><p>One screen that does one job</p></details>
+<fieldset><legend>2. Why test with blank, zero and odd inputs?</legend>
+<label><input type="radio" name="q2" value="0"> To annoy the AI</label>
+<label><input type="radio" name="q2" value="1"> AI-written code often fails at the edges</label>
+<label><input type="radio" name="q2" value="2"> It makes the tool faster</label>
+</fieldset>
+<details><summary>Check answer 2</summary><p>AI-written code often fails at the edges</p></details>
+<fieldset><legend>3. Which tool needs a real developer to review it?</legend>
+<label><input type="radio" name="q3" value="0"> Anything handling other people's data, payments or passwords</label>
+<label><input type="radio" name="q3" value="1"> A tip calculator for yourself</label>
+<label><input type="radio" name="q3" value="2"> A countdown page</label>
+</fieldset>
+<details><summary>Check answer 3</summary><p>Anything handling other people's data, payments or passwords</p></details>
+</section>

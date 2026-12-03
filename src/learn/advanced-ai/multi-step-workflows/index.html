@@ -1,0 +1,64 @@
+---
+layout: "layouts/course-reader.njk"
+title: "Multi-step workflows | Spinnit"
+description: "Break a big job into a chain of small prompts that each do one thing well."
+canonical: "https://spinnit.site/learn/advanced-ai/multi-step-workflows/"
+permalink: "/learn/advanced-ai/multi-step-workflows/index.html"
+dateModified: "2026-12-03"
+lang: "en"
+noAlternates: true
+publicationStatus: "published"
+contentType: "lesson"
+h1: "Multi-step workflows"
+jsonLd: "{\"@context\":\"https://schema.org\",\"@type\":\"LearningResource\",\"name\":\"Multi-step workflows\",\"description\":\"Break a big job into a chain of small prompts that each do one thing well.\",\"url\":\"https://spinnit.site/learn/advanced-ai/multi-step-workflows/\",\"inLanguage\":\"en\",\"isAccessibleForFree\":true,\"provider\":{\"@type\":\"Organization\",\"name\":\"Spinnit\",\"url\":\"https://spinnit.site/\"},\"dateModified\":\"2026-12-03\"}"
+courseId: "advanced-ai"
+levelId: "level-1"
+levelNumber: 1
+levelTitle: "Course lessons"
+lessonId: "multi-step-workflows"
+lessonNumber: 6
+estimatedMinutes: 12
+learningObjectives: ["Break a big job into a chain of small prompts that each do one thing well."]
+---
+<p>Asking for a finished article, plan or analysis in one prompt usually gives a mediocre result. Professionals split the job into stages, check each stage, and feed the result into the next. This is called chaining, and it is the single biggest step up in quality available to you.</p>
+<p><strong>A typical chain for a written piece:</strong></p>
+<ol>
+<li><strong>Gather.</strong> Collect the facts, notes and sources.</li>
+<li><strong>Outline.</strong> Ask for a structure. Fix it yourself.</li>
+<li><strong>Draft.</strong> Write section by section from the outline and your notes.</li>
+<li><strong>Critique.</strong> Ask for weaknesses, as a strict reviewer.</li>
+<li><strong>Revise.</strong> Apply the fixes you agree with.</li>
+<li><strong>Check.</strong> Verify facts, numbers and names.</li>
+</ol>
+<p><strong>Why it works.</strong> Each step has one clear goal, so the AI does it better. You catch errors early, before they are built into everything that follows. And you keep control of the decisions that matter.</p>
+<p><strong>Checkpoints.</strong> After each step, look at the result before continuing. A wrong outline produces a wrong draft however good the prompt.</p>
+<p><strong>Use different tools for different steps.</strong> A search-focused tool for gathering, your favourite writer for drafting, a second tool for the critique. A fresh tool often sees problems the first one missed.</p>
+<p><strong>Write the chain down.</strong> Once a chain works, save it as a numbered list of prompts with gaps for the details. This is a reusable workflow. It is also the plan you will need if you later automate the task.</p>
+<p><strong>Keep it as short as the job allows.</strong> Three good steps beat eight fussy ones.</p>
+<h2>Example</h2>
+<pre><code>Step 1 of 4. I am writing a guide on [topic] for [audience]. Here are my notes: [paste]. Propose an outline with 5 to 7 sections. For each section, one line on its purpose. Do not write the guide yet. Then stop and wait for my changes.
+
+(Next steps I will send: 2. Draft section by section using only my notes. 3. Critique the full draft as a strict editor. 4. Revise using the critique points I approve.)
+</code></pre>
+<h2>Your task</h2>
+<p>Choose a substantial piece of work: a guide, a plan, a report or a long post. Design a chain of three to six steps and run it, checking the result after each step. Save the chain as a reusable numbered list of prompts.</p>
+<section class="reader-quiz"><h2>Quick check</h2>
+<fieldset><legend>1. What is chaining?</legend>
+<label><input type="radio" name="q1" value="0"> Sending the same prompt many times</label>
+<label><input type="radio" name="q1" value="1"> Using only one very long prompt</label>
+<label><input type="radio" name="q1" value="2"> Breaking a job into steps, each with one goal, and feeding results forward</label>
+</fieldset>
+<details><summary>Check answer 1</summary><p>Breaking a job into steps, each with one goal, and feeding results forward</p></details>
+<fieldset><legend>2. Why check after each step?</legend>
+<label><input type="radio" name="q2" value="0"> Errors caught early do not get built into later steps</label>
+<label><input type="radio" name="q2" value="1"> To use more messages</label>
+<label><input type="radio" name="q2" value="2"> The AI requires it</label>
+</fieldset>
+<details><summary>Check answer 2</summary><p>Errors caught early do not get built into later steps</p></details>
+<fieldset><legend>3. What should you do once a chain works well?</legend>
+<label><input type="radio" name="q3" value="0"> Save it as a reusable list of prompts</label>
+<label><input type="radio" name="q3" value="1"> Forget it</label>
+<label><input type="radio" name="q3" value="2"> Make it longer</label>
+</fieldset>
+<details><summary>Check answer 3</summary><p>Save it as a reusable list of prompts</p></details>
+</section>

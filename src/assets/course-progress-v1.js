@@ -195,6 +195,12 @@
     var roots = getRoots();
     if (roots.length === 0) return;
 
+    // Each new course saves independently. The original course retains its existing key.
+    var reader = roots[0].closest("[data-progress-namespace]");
+    if (reader && isSafeId(reader.dataset.progressNamespace)) {
+      STORAGE_KEY += "." + reader.dataset.progressNamespace;
+    }
+
     var registry = buildCourseRegistry(roots);
     if (Object.keys(registry).length === 0) return;
 
