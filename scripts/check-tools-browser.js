@@ -41,6 +41,20 @@ async function exercise(browser, origin, width, height) {
     assert.ok(overflow <= 1, page.url() + " overflows " + width + "px viewport by " + overflow);
   }
   async function position(id) {
+    if (width === 390) {
+      // Exercise a larger default reading size alongside the standard mobile view.
+      const style = await page.addStyleTag({ content: "html { font-size: 20px }" });
+      await checkWidth();
+      const menu = await page.locator(".tool-mast nav a").evaluateAll(links => links.map(link => link.offsetTop));
+      assert.equal(new Set(menu).size, 1, "Uneven mobile navigation at larger text size");
+      for (const preset of await page.locator(".chore-presets button").all()) {
+        const bounds = await preset.boundingBox();
+        assert.ok(bounds.height < 60, "Preset label wraps mid-word");
+      }
+      const large = await page.locator(id).boundingBox();
+      console.log(width, id, "at 20px starts at", Math.round(large.y), "px");
+      await style.evaluate(node => node.remove());
+    }
     const box = await page.locator(id).boundingBox();
     assert.ok(box && box.height >= 44, "Button too small " + id);
     console.log(width, id, "starts at", Math.round(box.y), "px");

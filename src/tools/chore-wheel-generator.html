@@ -26,13 +26,13 @@ jsonLd: |
     "isAccessibleForFree": true
   }
 extraHead: |
-  <link rel="stylesheet" href="/assets/chore-planner-v1.css">
+  <link rel="stylesheet" href="/assets/chore-planner-v1.css?v=2">
   <script src="/assets/chore-planner-v1.js" defer></script>
 ---
 <main class="chore-tool wrap">
   <div class="chore-intro">
     <h1>Chore wheel <em>generator</em></h1>
-    <p>Share the jobs, then print a chart for the fridge or send it to your group chat.</p>
+    <p>Make a rota to print or share.</p>
   </div>
 
   <div class="chore-columns">
@@ -43,7 +43,7 @@ extraHead: |
         <button type="button" data-example="family">Family</button>
         <button type="button" data-example="office">Office</button>
       </div>
-      <p class="chore-tip" id="listHelp">Edit the lists. Use commas or new lines.</p>
+      <p class="chore-tip" id="listHelp">Use commas or new lines.</p>
       <label for="chorePeople">People</label>
       <textarea id="chorePeople" rows="2" autocomplete="off" spellcheck="false" aria-describedby="listHelp">Alex, Sam, Jo, Chris</textarea>
       <label for="choreTasks">Chores</label>
