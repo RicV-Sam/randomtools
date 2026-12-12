@@ -1,205 +1,139 @@
 ---
 layout: layouts/base.njk
-title: "Simple, Practical AI for Complete Beginners | Spinnit"
-description: "Understand and use AI confidently in everyday life. Friendly guides for over 50s: try ChatGPT, write an email, protect your privacy and check answers."
-ogDescription: "Simple, practical AI guidance for complete beginners, especially adults 50+. Learn safely, one useful task at a time."
+title: "Free Name Picker Wheel and Chore Planner | Spinnit"
+description: "Spin a wheel to pick a name, take turns without repeats or make a printable chore rota for your household. Free in your browser, with no sign-up."
 canonical: "https://spinnit.site/"
-socialImage: "https://spinnit.site/assets/images/spinnit-learn-ai-social.png"
-socialImageWidth: 1200
-socialImageHeight: 630
-socialImageAlt: "Spinnit — simple, practical AI learning for complete beginners."
-dateModified: "2026-12-03"
+dateModified: "2026-12-12"
+toolsFirst: true
 noAds: true
+noAlternates: true
 extraHead: |
-  <link rel="stylesheet" href="/assets/learning-accessibility.css">
-hideNav: true
+  <link rel="stylesheet" href="/assets/spinnit-home-v1.css">
+  <script defer src="/assets/spinnit-home-v1.js"></script>
 jsonLd: |
   {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://spinnit.site/#website",
-        "name": "Spinnit",
-        "url": "https://spinnit.site/",
-        "description": "Simple, practical AI learning for complete beginners, with free step-by-step lessons and browser tools."
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://spinnit.site/#organization",
-        "name": "Spinnit",
-        "url": "https://spinnit.site/",
-        "email": "hello@spinnit.site",
-        "description": "Spinnit helps complete beginners, especially adults 50+, use AI for practical everyday tasks with confidence and care."
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://spinnit.site/#webpage",
-        "name": "Simple, Practical AI for Complete Beginners | Spinnit",
-        "url": "https://spinnit.site/",
-        "isPartOf": { "@id": "https://spinnit.site/#website" },
-        "publisher": { "@id": "https://spinnit.site/#organization" },
-        "description": "Learn to use AI with calm, step-by-step guidance for complete beginners, especially adults 50+."
-      },
-      {
-        "@type": "ItemList",
-        "name": "Start learning AI with Spinnit",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "AI for Over 50s and Complete Beginners", "url": "https://spinnit.site/ai-for-over-50s/" },
-          { "@type": "ListItem", "position": 2, "name": "AI for Complete Beginners: Write Better Prompts", "url": "https://spinnit.site/learn/ai-prompting/" },
-          { "@type": "ListItem", "position": 3, "name": "AI Prompt Builder", "url": "https://spinnit.site/tools/ai-prompt-builder/" }
-        ]
-      }
+      {"@type":"WebSite","@id":"https://spinnit.site/#website","name":"Spinnit","url":"https://spinnit.site/",
+       "description":"Free tools to pick names, share chores and organise turns."},
+      {"@type":"Organization","@id":"https://spinnit.site/#organization","name":"Spinnit","url":"https://spinnit.site/","email":"hello@spinnit.site"},
+      {"@type":"WebPage","@id":"https://spinnit.site/#webpage","url":"https://spinnit.site/",
+       "name":"Free Name Picker Wheel and Chore Planner | Spinnit","isPartOf":{"@id":"https://spinnit.site/#website"},
+       "publisher":{"@id":"https://spinnit.site/#organization"},"dateModified":"2026-12-12",
+       "mainEntity":{"@type":"WebApplication","name":"Spinnit Name Picker Wheel","applicationCategory":"UtilitiesApplication",
+       "url":"https://spinnit.site/","operatingSystem":"Any","isAccessibleForFree":true,
+       "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}
     ]
   }
-pageStyle: |
-  .home-nav-links { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; justify-content:flex-end; }
-  .home-nav-links a { color:var(--text2); font-family:var(--mono); font-size:12px; white-space:nowrap; }
-  .home-nav-links a:hover { color:var(--text); }
-  .home-main { width:min(100%,1080px); margin-inline:auto; padding:0 1.5rem 5rem; }
-  .home-hero { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(16rem,.65fr); gap:clamp(2rem,7vw,6rem); align-items:end; padding:clamp(4rem,10vw,7rem) 0 4rem; }
-  .home-eyebrow, .home-kicker { color:var(--accent2); font-family:var(--mono); font-size:.75rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
-  .home-hero h1 { max-width:15ch; margin:.7rem 0 1.25rem; font-size:clamp(2.65rem,8vw,5.5rem); font-weight:600; letter-spacing:-.055em; line-height:.98; text-wrap:balance; }
-  .home-hero .lede { max-width:62ch; color:var(--text2); font-size:clamp(1.05rem,2.5vw,1.25rem); line-height:1.75; }
-  .home-actions { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.75rem; }
-  .home-button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:.75rem 1rem; border:1px solid var(--border2); border-radius:var(--radius); color:var(--text); font-family:var(--mono); font-size:.8rem; font-weight:700; }
-  .home-button--primary { border-color:var(--accent2); background:var(--accent2); color:var(--bg); }
-  .home-button:hover { border-color:var(--accent2); color:var(--text); }
-  .home-button--primary:hover { background:var(--accent2); color:var(--bg); }
-  .home-section { padding:3.5rem 0; border-top:1px solid var(--border); scroll-margin-top:6rem; }
-  .home-section-head { display:grid; grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr); gap:clamp(1.5rem,6vw,5rem); margin-bottom:2rem; }
-  .home-section h2 { margin:.5rem 0 0; font-size:clamp(1.7rem,4vw,2.65rem); letter-spacing:-.035em; line-height:1.08; text-wrap:balance; }
-  .home-section-intro { max-width:62ch; color:var(--text2); line-height:1.75; }
-  .home-path { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-block:1px solid var(--border); }
-  .home-path article { padding:1.5rem; border-right:1px solid var(--border); }
-  .home-path article:last-child { border-right:0; }
-  .home-step { color:var(--accent2); font-family:var(--mono); font-size:.72rem; }
-  .home-path h3 { margin:.75rem 0 .55rem; font-size:1.1rem; }
-  .home-path p, .home-link-list p { color:var(--text2); font-size:.92rem; line-height:1.7; }
-  .home-text-link { display:inline-block; margin-top:1rem; font-family:var(--mono); font-size:.78rem; }
-  .home-task-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--border); border:1px solid var(--border); }
-  .home-task-grid article { min-width:0; padding:1.5rem; background:var(--bg); }
-  .home-task-grid h3 { margin:0 0 .5rem; font-size:1.05rem; }
-  .home-task-grid p { color:var(--text2); line-height:1.7; }
-  .home-safety { display:grid; grid-template-columns:minmax(0,1fr) minmax(16rem,.75fr); gap:2rem; padding:2rem; border:1px solid var(--border2); background:var(--bg2); }
-  .home-safety h2 { margin:.5rem 0 1rem; }
-  .home-safety ul { padding-left:1.2rem; color:var(--text2); }
-  .home-safety li + li { margin-top:.65rem; }
-  .home-safety aside { align-self:center; padding:1.25rem; border-left:3px solid var(--text2); color:var(--text2); }
-  .home-link-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
-  .home-link-list a { display:block; min-height:100%; padding:1.25rem; border:1px solid var(--border); border-radius:var(--radius); color:inherit; }
-  .home-link-list a:hover { border-color:var(--accent2); }
-  .home-link-list h3 { margin:0 0 .45rem; font-size:1rem; }
-  .home-legacy { padding-top:2.5rem; border-top:1px solid var(--border); color:var(--text2); }
-  .home-legacy h2 { color:var(--text); font-size:1.25rem; margin-bottom:.7rem; }
-  .home-legacy p { max-width:75ch; line-height:1.75; }
-  @media (max-width:760px) {
-    .home-hero, .home-section-head, .home-safety { grid-template-columns:1fr; }
-    .home-hero { gap:2.5rem; }
-    .home-path { grid-template-columns:1fr; }
-    .home-path article { border-right:0; border-bottom:1px solid var(--border); }
-    .home-path article:last-child { border-bottom:0; }
-    .home-link-list { grid-template-columns:1fr; }
-  }
-  @media (max-width:560px) {
-    .nav { align-items:flex-start; flex-direction:column; }
-    .home-nav-links { justify-content:flex-start; gap:.65rem 1rem; width:100%; }
-    .home-main { padding-inline:1rem; }
-    .home-hero { padding-top:3rem; }
-    .home-actions, .home-button { width:100%; }
-    .home-task-grid { grid-template-columns:1fr; }
-    .home-safety { padding:1.25rem; }
-  }
-pageScript: |
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('/sw.js').catch(() => {});
-  }
 ---
-<header class="nav">
-  <a class="nav-logo" href="/" aria-label="Spinnit home">spinn<span>it</span></a>
-  <nav class="home-nav-links" aria-label="Primary navigation">
-    <a href="/ai-for-over-50s/">Start here</a>
-    <a href="/learn/">Learn AI</a>
-    <a href="/ai-for-over-50s/#ai-safety">AI safety</a>
-    <a href="/ai/">AI tools</a>
-    <a href="/tools/">Free random tools</a>
-  </nav>
-</header>
+<main class="home-tools">
+  <section class="wrap quick" aria-labelledby="home-title">
+    <div class="intro">
+      <p class="kicker">Free name picker</p>
+      <h1 id="home-title">Whose<br> <em>turn</em> is it?</h1>
+      <p class="lead">Spin for tonight’s washing-up or <a href="#planner">plan the whole week</a>. Your names stay in this browser.</p>
+      <div class="picker-controls" id="controls" hidden>
+        <div class="action-row">
+          <button class="btn primary" id="spin">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10a8 8 0 1 0-.8 6M20 4v6h-6"/></svg>
+            Spin the wheel
+          </button>
+          <button class="btn" id="edit" aria-expanded="false" aria-controls="peopleBox">Edit names</button>
+        </div>
+        <div id="peopleBox" hidden>
+          <label for="names">Add 2 to 8 different names</label>
+          <p class="help" id="help">Use commas or new lines, up to 18 characters per name. For a larger group, try the <a href="/tools/wheel-of-names.html">full wheel</a>.</p>
+          <textarea id="names" rows="3" aria-describedby="help nameError" autocomplete="off" spellcheck="false">Alex, Sam, Jo, Chris, Ali, Kim</textarea>
+          <p id="nameError" role="alert"></p>
+          <div class="action-row"><button id="apply" class="btn primary">Use names</button><button class="btn" id="cancel">Cancel</button></div>
+        </div>
+        <label class="tick"><input type="checkbox" id="once" checked>Give everyone a turn before repeats</label>
+        <p id="status" role="status" aria-atomic="true">Six example names ready. Try a spin.</p>
+        <div id="progress" hidden>
+          <p id="history"></p>
+          <button id="reset">Start a new round</button>
+        </div>
+      </div>
+      <noscript><p>Enable JavaScript to spin. You can also write the names on slips of paper, draw one and keep it aside until everyone has had a turn.</p></noscript>
+    </div>
+    <div class="board"><svg id="disk" viewBox="0 0 500 500" role="img" aria-label="Picker wheel with six example names">
+<g stroke="#181f38" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path fill="#ffcd54" d="M46 55Q71 53 76 22Q79 49 106 55Q79 58 76 86Q72 58 46 55Z"/><path fill="#ff927d" d="M408 432Q428 429 431 405Q434 428 456 432Q433 436 431 457Q428 436 408 432Z"/>
+<path d="M425 59l13-22m3 36 23-10M47 420l-15 15m29 .5-6 20" fill="none"/>
+<circle cx="250" cy="260" r="222" fill="#181f38"/><circle cx="250" cy="250" r="222" fill="#fffefa"/><g id="sectors">
+  {% for colour in ["#ffcf59","#ff9d83","#c2b0ff","#8bdecf","#ffb5d3","#a2c5ff"] %}
+  <path d="M250 250 146 69.87 A208 208 0 0 1 354 69.87Z" fill="{{ colour }}" transform="rotate({{ loop.index0 * 60 }} 250 250)" stroke-width="3" />
+  {% endfor %}
+</g><circle cx="250" cy="250" r="43" fill="#fffefa"/><circle cx="250" cy="250" r="13" fill="#181f38"/>
+<path d="M226 16Q225 9 233 9H267Q275 9 274 16L255 67Q250 77 245 67Z" fill="#343bd2"/><circle cx="250" cy="27" r="5" stroke="none" fill="white"/></g></svg></div>
 
-<main class="home-main">
-  <section class="home-hero" aria-labelledby="home-title">
-    <div>
-      <p class="home-eyebrow">Free AI courses for beginners</p>
-      <h1 id="home-title">Learn AI for everyday life.</h1>
-      <p class="lede">Learn how to write a useful prompt, check an answer and decide what to trust. Start from scratch with our over-50s guide or choose from seven free courses.</p>
-      <div class="home-actions">
-        <a class="home-button home-button--primary" href="/learn/#courses">Browse the courses</a>
-        <a class="home-button" href="/ai-for-over-50s/">Start with the over-50s guide</a>
+  </section>
+
+  <section id="planner" aria-labelledby="plan-title">
+    <div class="wrap plan-layout">
+      <div>
+        <p class="kicker">Printable chore planner</p>
+        <h2 id="plan-title">Share the jobs. <br>Keep the peace.</h2>
+        <p>Pass each job to the next person every week. If someone’s away, cover their turn without changing the rest of the rota.</p>
+        <div class="action-row">
+          <a class="btn primary" href="/tools/chore-wheel-generator.html" id="plan-link">Make a chore rota →</a>
+        </div>
+        <p class="help" id="transfer-hint">Edit the jobs, choose the dates and print or share the plan.</p>
+      </div>
+      <div class="sheet">
+        <div class="week-title">
+          <h3 id="week" aria-live="polite">Week 1</h3>
+          <div class="week-actions" id="week-actions" hidden>
+            <button id="prev" aria-label="Previous week" disabled>←</button>
+            <button id="next" aria-label="Next week">→</button>
+          </div>
+        </div>
+        <dl id="assignments">
+          <div><dt>Washing-up</dt><dd>Alex</dd></div>
+          <div><dt>Bins</dt><dd>Sam</dd></div>
+          <div><dt>Kitchen</dt><dd>Jo</dd></div>
+          <div><dt>Hoovering</dt><dd>Chris</dd></div>
+        </dl>
+        <p class="help" id="preview-note">Example rota with four jobs.</p>
       </div>
     </div>
-    <aside class="home-exercise" aria-labelledby="try-letter">
-      <p class="home-eyebrow">Five-minute exercise</p>
-      <h2 id="try-letter">Spot the wrong deadline</h2>
-      <blockquote>“We’ve reserved a place for you at the photography afternoon on 18 March. Please reply by 6 March if you want to keep your place.”</blockquote>
-      <p>An AI summary says to reply by 18 March. Which words would you check?</p>
-      <a class="home-text-link" href="/learn/everyday-life/letters-forms-and-official-messages/#letter-challenge">Try the letter challenge &rarr;</a>
-    </aside>
   </section>
 
-  <section class="home-section" aria-labelledby="start-heading">
-    <div class="home-section-head">
-      <div><h2 id="start-heading">How to get started</h2></div>
-      <p class="home-section-intro">You do not need to learn everything about AI. Begin with what it can and cannot do, practise one useful task, then learn how to check the answer before relying on it.</p>
-    </div>
-    <div class="home-path">
-      <article><p class="home-step">01 — Understand</p><h3>Start with AI basics</h3><p>Learn what an AI assistant does, what “prompt” means and where mistakes can happen.</p><a class="home-text-link" href="/ai-for-over-50s/">Read the beginner guide →</a></article>
-      <article><p class="home-step">02 — Practise</p><h3>Ask for something useful</h3><p>Follow five short lessons to write clearer requests for real, everyday tasks.</p><a class="home-text-link" href="/learn/ai-prompting/">Start the free course →</a></article>
-      <article><p class="home-step">03 — Check</p><h3>Stay in control</h3><p>Protect personal information, spot confident-sounding errors and verify important advice.</p><a class="home-text-link" href="/ai-for-over-50s/#ai-safety">Learn the safety basics →</a></article>
+  <section class="wrap more" aria-labelledby="more-heading">
+    <h2 id="more-heading">More ways to pick.</h2>
+    <div class="more-grid">
+
+      <a class="tile" href="/tools/fair-rotation-generator.html"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#ffcd54"/><path d="M15 27a16 16 0 0 1 29-5m-9 1h10V13M45 33a16 16 0 0 1-29 5m9-1H15v10" fill="none" stroke="#181f38" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Take turns →</h3><p>Put everyone in order for a meeting or a class presentation.</p></a>
+
+      <a class="tile" href="/tools/team-picker.html"><svg viewBox="0 0 60 60" aria-hidden="true"><rect x="2" y="2" width="56" height="56" rx="14" fill="#a59eff"/><g stroke="#181f38" stroke-width="3" fill="none"><circle cx="21" cy="23" r="6"/><circle cx="39" cy="23" r="6"/><path d="M11 43Q12 32 21 32T31 43M30 39Q32 32 39 32T49 43"/></g></svg>
+        <h3>Make teams →</h3><p>Split a list of players into groups for your next game.</p></a>
+
+      <a class="tile" href="/tools/penalty-shootout-generator.html"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#76d7c9"/><g stroke="#181f38" stroke-width="2.6" fill="none" stroke-linejoin="round"><circle cx="30" cy="30" r="18"/><path fill="#181f38" d="M30 22l8 6-3 9H25l-3-9Z"/><path d="M30 22V12M22 28l-9-3m25 3 9-3M25 37l-6 7m16-7 6 7"/></g></svg>
+        <h3>Penalty shootout →</h3><p>Set up a penalty shootout and see who wins.</p></a></div>
+    <div class="shortcuts">
+      <a href="/tools/wheel-of-names.html">Wheel for larger groups</a>
+      <a href="/classroom-random-tools/">Classroom tools</a>
+      <a href="/tools/random-number.html">Random numbers</a>
+      <a href="/tools/dice-roller.html">Dice roller</a>
+      <a href="/tools/">All free tools →</a>
     </div>
   </section>
-
-  <section class="home-section" aria-labelledby="everyday-heading">
-    <div class="home-section-head">
-      <div><p class="home-kicker">Everyday AI</p><h2 id="everyday-heading">Begin with a task you already understand</h2></div>
-      <p class="home-section-intro">AI is easier to judge when you use it as a helper—not an unquestioned expert. These are sensible first uses because you can review and change the result yourself.</p>
-    </div>
-    <div class="home-task-grid">
-      <article><h3>Write and rewrite</h3><p>Draft a polite email, simplify a difficult paragraph or adjust the tone of something you wrote.</p><a class="home-text-link" href="/ai-for-over-50s/use-ai-to-write-emails/">Write an email with AI →</a></article>
-      <article><h3>Plan and organise</h3><p>Create a packing list, meal ideas, questions for an appointment or a simple weekly plan.</p><a class="home-text-link" href="/ai-for-over-50s/everyday-ai-prompts/#planning">Try a planning prompt →</a></article>
-      <article><h3>Learn and explain</h3><p>Ask for a plain-English explanation, examples or a short quiz on a topic you are learning.</p><a class="home-text-link" href="/ai-for-over-50s/everyday-ai-prompts/#learning">Try a learning prompt →</a></article>
-      <article><h3>Explore ideas</h3><p>Brainstorm a day out, hobby project, gift list or questions to research further.</p><a class="home-text-link" href="/ai-for-over-50s/useful-things-ai-can-do/">Find an everyday task to try →</a></article>
-    </div>
-  </section>
-
-  <section class="home-section home-safety" id="ai-safety" aria-labelledby="safety-heading">
+  <section class="wrap home-learn" aria-labelledby="learn-title">
     <div>
-      <p class="home-kicker">Safety before shortcuts</p>
-      <h2 id="safety-heading">Useful answers still need your judgement</h2>
-      <ul>
-        <li>Do not paste passwords, payment details or private identifying information into an AI chat.</li>
-        <li>Check important facts with a reliable source, especially health, legal and financial information.</li>
-        <li>Treat urgent requests for money, login details or secrecy as possible scams—even if the message looks convincing.</li>
-        <li>Ask what is uncertain, what may be out of date and which sources you should verify.</li>
-      </ul>
-      <a class="home-text-link" href="/ai-for-over-50s/#ai-safety">Read the complete beginner safety checklist →</a>
+      <p class="kicker">Everyday AI</p>
+      <h2 id="learn-title">Is “clean the kitchen” one job or five?</h2>
+      <a href="/learn/everyday-life/food-home-and-family-planning/#cleaning-rota">Try the home planning lesson →</a>
     </div>
-    <aside><strong>Simple rule:</strong> use AI to help you think, draft and organise. Do not let it make a high-stakes decision for you.</aside>
-  </section>
-
-  <section class="home-section" aria-labelledby="continue-heading">
-    <div class="home-section-head">
-      <div><h2 id="continue-heading">More ways to practise</h2></div>
-      <p class="home-section-intro">The learning path stays practical: short lessons first, a simple prompt-building tool next, then independent reviews when you want help choosing an AI service.</p>
-    </div>
-    <div class="home-link-list">
-      <a href="/learn/ai-prompting/"><h3>Beginner prompt course</h3><p>Five lessons, about 50 minutes in total, with examples and exercises.</p></a>
-      <a href="/ai-for-over-50s/everyday-ai-prompts/"><h3>12 everyday prompts</h3><p>Start with safe, practical examples for writing, planning, hobbies and learning.</p></a>
-      <a href="/ai-for-over-50s/ai-scams-and-deepfakes/"><h3>AI scam safety</h3><p>Use a pause-and-verify routine when a message, call or video feels urgent.</p></a>
+    <div>
+      <p>Ask an AI assistant, “Divide cleaning the kitchen into four jobs of about ten minutes each. Give me a list I can copy.”</p>
+      <p>Check the timings against your own kitchen. Put the jobs into the planner and add the names there.</p>
+      <a href="/learn/foundation/">New to AI? Start here →</a>
     </div>
   </section>
-
-  <section class="home-legacy" aria-labelledby="legacy-heading">
-    <h2 id="legacy-heading">Looking for the original Spinnit tools?</h2>
-    <p>They are still here. Browse <a href="/tools/">all browser tools</a>, including random generators, wheels and pickers, or go directly to the <a href="/classroom-random-tools/">classroom</a>, <a href="/workplace-random-tools/">workplace</a>, <a href="/tools/football/">football</a> and <a href="/senior-friendly-games/">accessible games</a> collections.</p>
-  </section>
+  <nav class="wrap shortcuts learn-links" id="ai-safety" aria-label="AI practice and safety">
+    <a href="/ai-for-over-50s/first-ai-conversation/">Practise a first conversation</a>
+    <a href="/learn/everyday-life/letters-forms-and-official-messages/#letter-challenge">Spot a wrong deadline</a>
+    <a href="/ai-practice-workbook/">Print the workbook</a>
+    <a href="/ai-for-over-50s/#ai-safety">AI safety</a>
+  </nav>
 </main>

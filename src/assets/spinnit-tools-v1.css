@@ -1,0 +1,92 @@
+/* Shared by the featured tools and directory. The existing lessons keep their own reading theme. */
+:root {
+  --ink: #181f38;
+  --blue: #343bd2;
+  --white: #fffefa;
+  --gold: #ffcd54;
+  --line: #c6c7ca;
+  --muted: #414b63;
+  color: var(--ink);
+  background: #faf8f1;
+  scroll-padding-block-start: 1.5rem;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font: 18px/1.55 "Segoe UI", Arial, sans-serif; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: Arial, sans-serif; text-wrap: balance; }
+h2 { font-size: clamp(1.8rem, 3.7vw, 3.15rem); letter-spacing: -.052em; line-height: 1.07; }
+h3 { font-size: 1.45rem; letter-spacing: -.035em; line-height: 1.2; }
+a { color: inherit; text-underline-offset: .21em; }
+a:hover { color: var(--blue); }
+button, input, textarea, select { color: inherit; font: inherit; }
+button, select, summary { cursor: pointer; }
+button:disabled { cursor: default; opacity: .57; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #184bb0; outline-offset: 4px; box-shadow: 0 0 0 4px white; }
+.wrap { width: min(1136px, 90%); margin-inline: auto; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-height: 48px;
+  padding: .65rem 1.15rem;
+  font: 700 1.03rem/1.35 "Segoe UI", Arial, sans-serif;
+  text-decoration: none;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  color: var(--ink);
+  background: var(--white);
+  transition: transform .16s, box-shadow .16s;
+}
+.btn.primary { color: #fff; background: var(--blue); border-color: var(--blue); }
+.btn:enabled:hover, a.btn:hover { transform: translateY(-2px); box-shadow: 0 3px 0 var(--ink); }
+.btn.primary:hover { background: #2226a9; border-color: #2226a9; }
+.btn:active { transform: translateY(0); }
+.skip-link {
+  position: absolute;
+  z-index: 10;
+  background: var(--white);
+  padding: .75rem 1rem;
+  left: 5%;
+  top: -12rem;
+}
+.skip-link:focus { top: .5rem; }
+#main-content { outline: none; }
+.tool-mast, .tool-foot, .tool-mast nav, .tool-foot nav, .brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.tool-mast { min-height: 86px; border-bottom: 1px solid var(--ink); gap: .3rem 1.5rem; }
+.tool-mast nav { gap: 0 clamp(1rem, 3vw, 2.65rem); }
+.tool-mast a, .tool-foot a { display: inline-flex; align-items: center; min-height: 44px; }
+.tool-mast a { text-decoration: none; }
+.tool-mast nav a, .tool-foot { font-size: 1rem; font-weight: 600; }
+.tool-mast nav a:hover, .tool-mast [aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.tool-mast [aria-current] { color: var(--blue); }
+.brand { font: 750 2.05rem/1 Arial, sans-serif; letter-spacing: -.075em; gap: .5rem; }
+.brand svg { width: 36px; height: 36px; }
+.tool-foot { padding: 1.1rem 0 1.85rem; border-top: 1px solid var(--ink); gap: .8rem 1.5rem; }
+.tool-foot nav { gap: .1rem 1.35rem; justify-content: flex-start; }
+.projector-mode :is(.tool-mast, .tool-foot, .skip-link) { display: none; }
+@media (max-width: 720px) {
+  .tool-mast { justify-content: center; padding: .55rem 0 .25rem; gap: .05rem; }
+  .brand { font-size: 1.7rem; }
+  .brand svg { width: 31px; height: 31px; }
+  .tool-mast nav { width: 100%; justify-content: space-between; gap: 0 .5rem; }
+  .tool-mast nav a { font-size: clamp(.875rem, 3.7vw, 1rem); }
+}
+@media (max-width: 374px) {
+  .tool-mast nav { display: grid; grid-template-columns: 1fr 1fr; }
+  .tool-mast nav a { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+@media print {
+  html, body { color: #111; background: white; }
+  .tool-mast, .tool-foot, .skip-link { display: none; }
+  .wrap { width: 100%; }
+}

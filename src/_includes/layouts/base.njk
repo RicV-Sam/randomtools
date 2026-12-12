@@ -1,16 +1,26 @@
 <!DOCTYPE html>
 <html lang="{{ locale.code or lang or 'en' }}" dir="{{ locale.dir or dir or 'ltr' }}">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1F50QF6G4B"></script>
+<meta charset="UTF-8">
+<!-- Keep local tests and private previews out of production analytics. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-1F50QF6G4B');
+  if (location.hostname === 'spinnit.site') {
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-1F50QF6G4B';
+    document.head.appendChild(tag);
+    gtag('js', new Date());
+    gtag('config', 'G-1F50QF6G4B');
+    // Count actions only. No user input, selections or results belong in events.
+    const actions = new Set(['rota_generated', 'rota_copy_success', 'rota_print_opened',
+      'round_completed', 'lesson_completed', 'wheel_spin']);
+    window.spinnitEvent = function (action) {
+      if (actions.has(action)) gtag('event', action);
+    };
+  }
 </script>
-<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {%- if not noAds %}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsenseClient }}" crossorigin="anonymous"></script>
@@ -73,7 +83,11 @@
 {%- endfor %}
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ stripped }}">
 {%- endif %}
+{%- if toolsFirst %}
+<link rel="stylesheet" href="/assets/spinnit-tools-v1.css">
+{%- else %}
 <link rel="stylesheet" href="/assets/style.css?v=20261203-light">
+{%- endif %}
 {%- if jsonLd %}
 <script type="application/ld+json">
 {{ jsonLd | safe }}
@@ -87,18 +101,22 @@
 {{ pageStyle | safe }}
 </style>
 {%- endif %}
+{%- if not toolsFirst %}
 <link rel="stylesheet" href="/assets/reading-v1.css">
+{%- endif %}
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to main content</a>
 
-{%- if not hideNav %}
+{%- if toolsFirst %}
+{% include "partials/tools-nav.njk" %}
+{%- elif not hideNav %}
 {% include "partials/nav.njk" %}
 {%- endif %}
 
 {%- set breadcrumbSchema = breadcrumbs or schemaBreadcrumbs %}
-{%- if breadcrumbs %}
+{%- if breadcrumbs and not toolsFirst %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
   <ol>
     {%- for crumb in breadcrumbs %}
@@ -143,7 +161,11 @@
 </section>
 {%- endif %}
 
+{%- if toolsFirst %}
+{% include "partials/tools-footer.njk" %}
+{%- else %}
 {% include "partials/footer.njk" %}
+{%- endif %}
 
 <script>
 window.bindGlobalShortcut = function (action, options) {
@@ -151,7 +173,9 @@ window.bindGlobalShortcut = function (action, options) {
   const keys = opts.keys || ["Space", "Enter"];
   const allowTextarea = Boolean(opts.allowTextarea);
   document.addEventListener("keydown", function (e) {
+    if (e.defaultPrevented || e.repeat || e.isComposing || e.altKey || e.ctrlKey || e.metaKey) return;
     const t = e.target;
+    if (t?.closest?.('button, a, label, summary, [role="button"], [role="link"], [role="tab"]')) return;
     if (t) {
       const isInput = t.tagName === "INPUT";
       const isTextarea = t.tagName === "TEXTAREA";

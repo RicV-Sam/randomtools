@@ -1,14 +1,14 @@
 {
   "id": "/",
-  "name": "Spinnit — Random Tools",
+  "name": "Spinnit - Pick names and share chores",
   "short_name": "Spinnit",
-  "description": "Free online random generators and pickers — dice, coins, passwords, names and more",
+  "description": "Spin a name wheel, make a chore rota or take turns with your group.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#f8f8f3",
-  "theme_color": "#f8f8f3",
+  "background_color": "#faf8f1",
+  "theme_color": "#faf8f1",
   "lang": "en",
   "categories": ["utilities", "productivity"],
   "icons": [

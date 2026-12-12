@@ -1,0 +1,30 @@
+.directory { padding: clamp(2rem, 4vw, 3.75rem) 0; overflow-wrap: anywhere; }
+.directory h1 { font-size: clamp(3rem, 7.6vw, 6rem); line-height: 1.06; letter-spacing: -.07em; }
+.directory h1 em { color: var(--blue); font: italic 1.03em/1 Georgia, serif; }
+.directory-lead { margin: .95rem 0 1.4rem; max-width: 56ch; font-size: 1.2rem; }
+.lookup { max-width: 42rem; }
+.lookup label { font-size: 1rem; font-weight: 650; }
+.lookup div { display: flex; gap: .55rem; margin: .35rem 0; }
+.lookup input { flex: 1; min-width: 0; max-width: 100%; border: 1.5px solid var(--ink); border-radius: 12px; padding: .75rem; background: white; }
+#found { font-size: 1rem; color: var(--muted); }
+.directory-featured, .tool-list { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
+.directory-featured { margin-top: 1.5rem; }
+.directory-featured a { display: block; border: 1.5px solid var(--ink); border-radius: 16px; padding: 1.25rem; background: #ffe3a2; font-size: 1.05rem; text-decoration: none; }
+.directory-featured a:nth-child(2) { background: #e7e8ff; }
+.directory-featured a:nth-child(3) { background: #bfeddf; }
+.directory-featured a:hover { color: var(--ink); box-shadow: 0 3px var(--ink); }
+.directory-featured a:hover strong { text-decoration: underline; }
+.directory-featured strong { display: block; font: 700 1.45rem/1.2 Arial,sans-serif; letter-spacing: -.04em; margin-bottom: .55rem; }
+.directory section { padding-top: 2rem; margin-top: 2rem; border-top: 1px solid var(--ink); }
+.directory h2 { font-size: clamp(1.7rem,3vw,2.3rem); margin-bottom: .6rem; }
+.directory section p { color: var(--muted); max-width: 70ch; }
+.tool-list { margin-top: .9rem; gap: .45rem 2rem; }
+.tool-list a { display: flex; align-items: center; min-height: 48px; padding: .5rem 0; border-bottom: 1px solid var(--line); font-size: 1.05rem; font-weight: 600; text-decoration: none; }
+.tool-list a:hover { text-decoration: underline; }
+.tool-faq h3 { font-size: 1.2rem; margin: 1.5rem 0 .4rem; }
+@media (max-width: 800px) {
+  .directory-featured { grid-template-columns: 1fr; gap: .75rem; }
+  .directory-featured a { padding: 1rem; }
+  .tool-list { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 540px) { .tool-list { grid-template-columns: 1fr; gap: .15rem; } }
