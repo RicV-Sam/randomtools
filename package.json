@@ -16,7 +16,9 @@
     "indexnow:key": "node scripts/write-indexnow-key.js",
     "submit:indexnow": "node scripts/submit-indexnow.js",
     "polish:ar:scan": "node scripts/polish-arabic.js --scan",
-    "polish:ar": "node scripts/polish-arabic.js"
+    "polish:ar": "node scripts/polish-arabic.js",
+    "check:tools": "node --test scripts/chore-planner.test.js scripts/fair-turns.test.js",
+    "check:browser": "node scripts/check-tools-browser.js"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",
@@ -24,6 +26,7 @@
     "gray-matter": "^4.0.3",
     "node-html-parser": "^7.1.0",
     "p-limit": "^7.3.0",
+    "playwright-core": "1.66.0",
     "rimraf": "^5.0.5"
   }
 }

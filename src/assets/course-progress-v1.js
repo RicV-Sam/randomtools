@@ -268,6 +268,8 @@
               "Progress changed for this page, but it could not be saved in this browser. It will reset when you leave or reload."
             );
           }
+
+          if (!completed) window.spinnitEvent?.("lesson_completed");
         });
       });
     });

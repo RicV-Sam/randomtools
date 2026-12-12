@@ -8,7 +8,7 @@ module.exports = {
   extraHead: `
     <link rel="stylesheet" href="/assets/learn-v1.css">
     <link rel="stylesheet" href="/assets/course-reader-v1.css">
-    <script src="/assets/course-progress-v1.js?v=20261203" defer></script>
+    <script src="/assets/course-progress-v1.js?v=20261212" defer></script>
   `,
   eleventyComputed: {
     breadcrumbs: (data) => data.learningBreadcrumbs || null,

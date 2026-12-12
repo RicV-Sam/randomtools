@@ -1,181 +1,50 @@
 ---
 layout: layouts/base.njk
-title: "About Spinnit — Simple, Practical AI Learning"
-description: "Spinnit helps complete beginners, especially adults 50+, learn practical AI skills safely while keeping its original free browser tools available."
-ogDescription: "Spinnit offers simple, practical AI learning for complete beginners plus free browser-based tools."
+toolsFirst: true
+noAds: true
+title: "About Spinnit | Free pickers, rotas and AI lessons"
+description: "Find out how Spinnit helps you pick a name, share chores, take turns and practise everyday AI skills. No account is needed."
 canonical: "https://spinnit.site/about.html"
-dateModified: "2026-08-31"
+dateModified: "2026-12-12"
 jsonLd: |
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": "AboutPage",
     "name": "About Spinnit",
     "url": "https://spinnit.site/about.html",
+    "dateModified": "2026-12-12",
     "isPartOf": { "@type": "WebSite", "name": "Spinnit", "url": "https://spinnit.site/" }
   }
 pageStyle: |
-  .prose {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 2rem 1.5rem 4rem;
-  }
-  .prose h1 {
-    font-size: clamp(1.6rem, 5vw, 2.4rem);
-    font-weight: 600;
-    letter-spacing: -0.03em;
-    margin-bottom: 0.75rem;
-    background: linear-gradient(135deg, #fff 0%, var(--accent2) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-  .prose .eyebrow {
-    font-family: var(--mono);
-    font-size: 11px;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--accent2);
-    margin-bottom: 0.75rem;
-  }
-  .prose h2 {
-    font-size: 16px;
-    font-weight: 600;
-    color: var(--accent2);
-    font-family: var(--mono);
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    margin: 2.5rem 0 0.75rem;
-  }
-  .prose p, .prose li {
-    font-size: 14px;
-    color: var(--text2);
-    line-height: 1.8;
-  }
-  .prose ul {
-    padding-left: 1.25rem;
-    margin: 0.5rem 0;
-  }
-  .prose li { margin-bottom: 0.3rem; }
-  .prose a { color: var(--accent2); }
-  .prose a:hover { color: var(--text); }
-  .tools-list {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
-    gap: 8px;
-    margin: 1rem 0;
-  }
-  .tools-list a {
-    background: var(--bg2);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 10px 12px;
-    font-size: 13px;
-    color: var(--text2);
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    transition: all 0.2s;
-    text-decoration: none;
-  }
-  .tools-list a:hover { border-color: var(--border2); color: var(--text); }
-  .mission-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
-    gap: 10px;
-    margin: 1rem 0;
-  }
-  .mission-card {
-    background: var(--bg2);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    padding: 1rem 1.1rem;
-  }
-  .mission-card .icon { font-size: 22px; margin-bottom: 6px; }
-  .mission-card strong { display: block; font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
-  .mission-card span { font-size: 12px; color: var(--text2); line-height: 1.5; }
-  .coming-soon {
-    background: var(--bg2);
-    border: 1px dashed var(--border2);
-    border-radius: var(--radius-lg);
-    padding: 1.25rem 1.5rem;
-    margin-top: 0.75rem;
-  }
+  .about-spinnit { max-width: 43rem; margin-inline: auto; padding-block: clamp(2rem, 6vw, 4rem); }
+  .about-spinnit h1 { font-size: clamp(2.5rem, 7vw, 4.4rem); letter-spacing: -.06em; line-height: 1.08; }
+  .about-spinnit h2 { font-size: clamp(1.5rem, 4vw, 2rem); letter-spacing: -.04em; line-height: 1.2; margin-top: 2rem; }
+  .about-spinnit p, .about-spinnit li { margin-top: .9rem; line-height: 1.65; }
+  .about-spinnit ul { padding-inline-start: 1.4rem; }
+  .about-spinnit a { color: var(--blue); text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
 ---
-<div class="prose">
-  <p class="eyebrow">About</p>
-  <h1>Practical AI learning, without the jargon</h1>
-  <p>Spinnit helps complete beginners understand and use AI for everyday tasks. The guidance is written especially with adults 50+ in mind, but it is open to anyone who wants a calm place to begin. No account, technical background or fast pace is required.</p>
+<main class="wrap about-spinnit">
+  <h1>About Spinnit</h1>
+  <p>Who goes first? Who’s doing the washing-up next week? Spinnit is a collection of free tools for decisions like these. You can use them in your browser without an account.</p>
 
-  <h2>Our mission</h2>
-  <div class="mission-grid">
-    <div class="mission-card">
-      <div class="icon">🆓</div>
-      <strong>Practical first</strong>
-      <span>Lessons begin with useful everyday tasks, not technical theory or hype.</span>
-    </div>
-    <div class="mission-card">
-      <div class="icon">🚫</div>
-      <strong>No sign-up</strong>
-      <span>Read the guides, complete the course and use the tools without an account.</span>
-    </div>
-    <div class="mission-card">
-      <div class="icon">📱</div>
-      <strong>Plain English</strong>
-      <span>New terms are explained, examples are concrete and safety comes before shortcuts.</span>
-    </div>
-    <div class="mission-card">
-      <div class="icon">🌍</div>
-      <strong>Independent</strong>
-      <span>Spinnit is a small independent site, not an AI provider or training company.</span>
-    </div>
-  </div>
-
-  <h2>Start learning AI</h2>
-  <p>Begin with the <a href="/ai-for-over-50s/">AI guide for adults 50+ and complete beginners</a>. It explains what AI is, suggests sensible first tasks and covers privacy, accuracy and scam awareness. Then take the free <a href="/learn/ai-prompting/">five-lesson beginner course</a> or use the <a href="/tools/ai-prompt-builder/">AI Prompt Builder</a> to organise a request in your browser.</p>
-
-  <h2>The original browser tools</h2>
-  <p>Spinnit has core tools for numbers, dice, coin flips, teams, wheels, passwords and names, plus purpose-built presets for specific jobs such as rolling 4d6-drop-lowest for D&amp;D, picking a classroom student without repeats, and drawing a giveaway winner.</p>
-  <div class="tools-list">
-    <a href="/tools/random-number.html">🎲 Random Number Generator</a>
-    <a href="/tools/dice-roller.html">⚄ Dice Roller</a>
-    <a href="/tools/coin-flip.html">🪙 Coin Flip</a>
-    <a href="/tools/team-picker.html">👥 Random Team Picker</a>
-    <a href="/tools/yes-no-wheel.html">🔮 Yes / No Wheel</a>
-    <a href="/tools/wheel-of-names.html">🎡 Wheel of Names</a>
-    <a href="/tools/colour-generator.html">🎨 Random Colour Generator</a>
-    <a href="/tools/password-generator.html">🔐 Password Generator</a>
-    <a href="/tools/lottery-picker.html">🍀 Lottery Number Picker</a>
-    <a href="/tools/percentage-generator.html">📊 Random Percentage</a>
-    <a href="/tools/list-shuffler.html">🔀 List Shuffler</a>
-    <a href="/tools/random-country.html">🌍 Random Country Generator</a>
-    <a href="/tools/random-name-generator.html">👤 Random Name Generator</a>
-  </div>
-  <p style="margin-top:1rem;"><a href="/tools/" style="color:var(--accent2);font-family:var(--mono);font-size:13px;">→ Browse the full list (13 tools + 20 presets)</a></p>
-
-  <h2>Who's behind it</h2>
-  <p>Spinnit is built and maintained by a small independent team based in England. We write the code ourselves, test every tool on the phones we actually own, and read every piece of feedback that comes in. No VC, no agency, no SEO farm — just a free utility site we wanted to exist.</p>
-  <p>If you've got an idea for a tool we should build, a bug we should fix, or a correction to make — write to us at <a href="mailto:hello@spinnit.site">hello@spinnit.site</a> or through the <a href="/contact.html">contact form</a>.</p>
-
-  <h2>What comes next</h2>
-  <div class="coming-soon">
-    <p>The beginner series now covers <a href="/ai-for-over-50s/chatgpt-for-beginners/">a first ChatGPT conversation</a>, <a href="/ai-for-over-50s/everyday-ai-prompts/">everyday prompts</a>, <a href="/ai-for-over-50s/what-not-to-share-with-ai/">privacy</a>, <a href="/ai-for-over-50s/how-to-check-ai-answers/">checking answers</a>, <a href="/ai-for-over-50s/ai-scams-and-deepfakes/">scams and deepfakes</a>, and <a href="/ai-for-over-50s/which-ai-assistant-should-i-use/">choosing an assistant</a>. The existing random, classroom, workplace and accessible tools remain available.</p>
-  </div>
-
-  <h2>How it's built</h2>
-  <p>Spinnit is built with <strong style="color:var(--text)">HTML, CSS, and JavaScript</strong>. Tool actions happen in the browser, so names, class lists, generated passwords and random results are not sent to Spinnit servers. The site is static, fast to load, and designed to work on phones, tablets, laptops and classroom displays.</p>
+  <h2>Choose how to share a turn</h2>
   <ul>
-    <li>No account or login system required</li>
-    <li>No class lists, names or generated passwords stored on Spinnit servers</li>
-    <li>Lightweight pages with no app install needed</li>
-    <li>Privacy details and Google service usage explained in the <a href="/privacy.html">Privacy Policy</a></li>
-    <li>Installable as a PWA on mobile and desktop</li>
+    <li><a href="/tools/wheel-of-names.html">Spin a wheel of names</a> for a one-off choice, such as who starts a game.</li>
+    <li><a href="/tools/fair-rotation-generator.html">Put people in order</a> when everyone needs a turn, such as a class giving presentations.</li>
+    <li><a href="/tools/chore-wheel-generator.html">Make a chore rota</a> when the same jobs come round each week. Split bigger jobs first so everyone agrees the workload feels fair.</li>
+    <li><a href="/tools/team-picker.html">Split a group into teams</a> or <a href="/tools/">browse all the tools</a>.</li>
   </ul>
+  <p>Read <a href="/how-spinnit-tools-work.html">how the tools work</a> and <a href="/randomness-and-fairness.html">when to use a draw or a rotation</a> before you choose a method for your group.</p>
 
-  <h2>Editorial principles</h2>
-  <p>Spinnit pages are written to help people choose and use the right tool, not to create thin search variations. We prioritise clear instructions, practical examples, official sources, honest limitations and descriptive links between tools, hubs and guides. Read <a href="/editorial-standards/">how we create and review AI learning guides</a>, <a href="/how-spinnit-tools-work.html">how Spinnit tools work</a> and how to think about <a href="/randomness-and-fairness.html">randomness and fairness</a>.</p>
+  <h2>Learn a useful AI skill</h2>
+  <p>Our free lessons are written for complete beginners, including adults over 50. Start with <a href="/learn/foundation/">AI Foundation</a>, try <a href="/learn/everyday-life/food-home-and-family-planning/#cleaning-rota">splitting a kitchen clean into smaller jobs</a> or <a href="/ai-practice-workbook/">print the practice workbook</a>.</p>
+  <p>For a quick reference, see the <a href="/ai-for-over-50s/">beginner guide</a> or read <a href="/editorial-standards/">how we review AI learning material</a>.</p>
 
-  <h2>Contact</h2>
-  <p>General enquiries: <a href="mailto:hello@spinnit.site">hello@spinnit.site</a><br>
-  Privacy concerns: <a href="mailto:privacy@spinnit.site">privacy@spinnit.site</a><br>
-  Privacy policy: <a href="/privacy.html">spinnit.site/privacy.html</a></p>
-</div>
+  <h2>What happens to your information?</h2>
+  <p>The name picker and rota tools run in your browser. If you copy, print or share a result, check who can see the names and jobs. Use nicknames or initials when that is enough.</p>
+  <p>Course progress is optional and saved in the browser you use. Our <a href="/privacy.html">privacy policy</a> explains how Spinnit uses browser storage and analytics.</p>
+
+  <h2>Send a suggestion or correction</h2>
+  <p>Spinnit is an independent site based in England. If a tool gives you a surprising result, tell us what you tried and what you expected. Use made-up names in your example.</p>
+  <p><a href="/contact.html">Contact Spinnit</a> or email <a href="mailto:hello@spinnit.site">hello@spinnit.site</a>. For privacy questions, email <a href="mailto:privacy@spinnit.site">privacy@spinnit.site</a>.</p>
+</main>

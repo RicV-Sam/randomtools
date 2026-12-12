@@ -1,6 +1,6 @@
 # Spinnit
 
-Spinnit is an Eleventy static site for practical AI learning, free random generators, picker tools, short guides, and an AI tools directory.
+Spinnit is an Eleventy static site for name picking, chore planning, fair rotations and other free browser tools. It also offers practical AI lessons, beginner guides and an AI tools directory.
 
 ## Structure
 
@@ -22,6 +22,8 @@ Spinnit is an Eleventy static site for practical AI learning, free random genera
 npm ci
 npm run build
 npm run check:content
+npm run check:tools
+npm run check:browser   # requires installed Google Chrome and fresh _site
 npm start
 ```
 

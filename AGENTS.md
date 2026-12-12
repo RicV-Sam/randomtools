@@ -1,7 +1,7 @@
 # Spinnit project instructions
 
 ## Purpose and priorities
-- Spinnit (`https://spinnit.site`) helps complete beginners, especially adults 50+, use AI safely for everyday tasks. Practical learning is the primary direction; preserve the established random tools, guides and AI directory as supporting resources.
+- Spinnit (`https://spinnit.site`) helps households and groups pick names, share jobs and take turns. Keep the original tools, practical AI learning for beginners (especially adults 50+), guides and AI directory available at their established URLs.
 - This is an Eleventy 3 static site using Nunjucks, HTML, CSS and browser JavaScript, hosted on GitHub Pages. There is no production backend or database.
 - Prefer calm, plain language, concrete tasks, readable controls and clear safety limits. Avoid invented expertise, ratings, reviews, learner results or accreditation.
 
@@ -14,6 +14,8 @@
 - `src/assets/` contains shared and feature assets; reuse learning styles and scope additions to their feature containers rather than changing global tool styles.
 - `.eleventy.js` configures builds/copying; `src/src.11tydata.js` computes routing/locale data; `src/_data/site.json` holds site settings; `src/_data/pageLocales.js` controls locale discovery and sitemap eligibility.
 - First-conversation content and account narration live in `src/_data/firstConversation.json` and `accountGuideNarration.json`; matching audio manifests and `scripts/learning-narration-config.json` connect reviewed text to static recordings.
+
+- The homepage, directory and featured tools opt into `toolsFirst: true` in the base layout. Share shell styles through `src/assets/spinnit-tools-v1.css` and keep tool behaviour and styles scoped. Do not put user input in analytics or URLs.
 
 ## Local commands and completion checks
 Use Node 20 (`.nvmrc`, also used by CI) and the committed npm lockfile.
