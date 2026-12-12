@@ -1,16 +1,16 @@
-const CACHE = 'spinnit-v6';
+const CACHE = 'spinnit-v7';
 const OFFLINE_URL = '/offline.html';
 const ASSETS = [
   '/',
-  '/assets/spinnit-tools-v1.css',
-  '/assets/spinnit-home-v1.css',
+  '/assets/spinnit-tools-v1.css?v=2',
+  '/assets/spinnit-home-v1.css?v=2',
   '/assets/spinnit-home-v1.js',
   '/assets/tool-directory-v1.css',
   '/assets/tool-directory-v1.js',
   '/tools/chore-wheel-generator.html',
   '/tools/fair-rotation-generator.html',
   '/assets/chore-planner-v1.js',
-  '/assets/chore-planner-v1.css',
+  '/assets/chore-planner-v1.css?v=2',
   '/assets/fair-turns-v1.js?v=20261212',
   '/assets/fair-turns-v1.css?v=20261212',
   '/ai-for-over-50s/',

@@ -60,6 +60,7 @@ button:disabled { cursor: default; opacity: .57; }
   flex-wrap: wrap;
 }
 .tool-mast { min-height: 86px; border-bottom: 1px solid var(--ink); gap: .3rem 1.5rem; }
+.tool-mast .short-label { display: none; }
 .tool-mast nav { gap: 0 clamp(1rem, 3vw, 2.65rem); }
 .tool-mast a, .tool-foot a { display: inline-flex; align-items: center; min-height: 44px; }
 .tool-mast a { text-decoration: none; }
@@ -75,10 +76,14 @@ button:disabled { cursor: default; opacity: .57; }
   .tool-mast { justify-content: center; padding: .55rem 0 .25rem; gap: .05rem; }
   .brand { font-size: 1.7rem; }
   .brand svg { width: 31px; height: 31px; }
-  .tool-mast nav { width: 100%; justify-content: space-between; gap: 0 .5rem; }
+  .tool-mast nav { width: 100%; justify-content: space-between; gap: 0 .35rem; }
   .tool-mast nav a { font-size: clamp(.875rem, 3.7vw, 1rem); }
 }
-@media (max-width: 374px) {
+@media (max-width: 480px) {
+  .tool-mast .short-label { display: inline; }
+  .tool-mast .wide-label { display: none; }
+}
+@media (max-width: 360px), (max-width: 18em) {
   .tool-mast nav { display: grid; grid-template-columns: 1fr 1fr; }
   .tool-mast nav a { justify-content: center; }
 }

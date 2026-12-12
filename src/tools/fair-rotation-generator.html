@@ -32,7 +32,7 @@ extraHead: |
 <main class="wrap fair-turns">
   <div class="ft-intro">
     <h1>Fair <em>rotation</em> generator</h1>
-    <p>Shuffle once, then take turns. Everyone gets one go before the next round.</p>
+    <p>Shuffle once. Everyone gets a turn before anyone goes twice.</p>
   </div>
 
   <noscript>
@@ -45,7 +45,7 @@ extraHead: |
         <label for="rotationItems">Names or tasks</label>
         <button class="ft-link" id="clearList" type="button">Clear list</button>
       </div>
-      <p class="ft-hint" id="listGuide">Try these examples or enter your own, one per line or separated by commas.</p>
+      <p class="ft-hint" id="listGuide">Use commas or new lines.</p>
       <textarea id="rotationItems" rows="4" autocomplete="off" spellcheck="false" aria-describedby="listGuide listNote listError">Avery, Blake, Casey, Devon, Emery, Finley</textarea>
       <p class="ft-hint" id="listNote">Editing the list clears the round. Copy it first if you want to keep it.</p>
       <p class="ft-error" id="listError" role="alert"></p>
